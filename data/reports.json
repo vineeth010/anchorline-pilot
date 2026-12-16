@@ -1,0 +1,15 @@
+[
+  {
+    "id": "RPT-20261216T180039Z-9dda98",
+    "created_utc": "2026-12-16T18:00:39Z",
+    "report_key": "daily:2026-12-16",
+    "date_ist": "2026-12-16",
+    "sent_utc": "2026-12-16T18:00:39Z",
+    "to": "vineethj.pis@gmail.com",
+    "subject": "[DRY RUN] Anchorline pilot — daily report — 2026-12-16 — +0.00%",
+    "body": "Portfolio: $100,000.00 (+0.00% since start) | S&P 500 (SPY) same period: +0.00%\nCash: $100,000.00 (100.0%) | Open positions: 0 | Completed trades: 0 / target 20\nRules in force: version 1 (unchanged)\nPilot window: 2026-12-17 to 2026-12-23\n\nBought since last report:\n- JCI [PLANNED - DRY RUN] 30 @ $142.97 (4.3% of portfolio) — analyst_upgrade. Reason: Evercore ISI upgraded Johnson Controls International from In Line to Outperform with a price target of $160. An upgrade from a major research desk typically drives immediate 1-2 day positive institutional trading flow. However, broader macroeconomic pressures on industrial construction could limit follow-through. News: https://www.marketscreener.com/news/evercore-isi-upgrades-johnson-controls-international-to-outperform-from-in-line-price-target-is-16-ce7850dcd88df126\n- AAPL [PLANNED - DRY RUN] 12 @ $326.79 (3.9% of portfolio) — major_contract. Reason: Apple and Micron entered into an $8.5 billion agreement for domestic memory production tailored to Apple's in-house 5G modems. This secures key domestic supply chains and demonstrates continued progress in Apple's custom silicon roadmap. However, production does not begin until 2028, meaning direct financial benefits are long-dated. News: https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia\n\nSold since last report:\n- None\n\nStill open:\n- None\n\nSource trust changes: none since last report\nRunning cost (latest day): Gemini $0.0000 (list-price equiv $0.0608) | total to date $0.0000 (list-price equiv $0.0608)\nDashboard: https://vineeth010.github.io/anchorline-pilot/\n\nPaper trading only. Learning exercise. Not investment advice.",
+    "message_id": "<179744403598.25076.7380596957374501630@anchorline-pilot.local>",
+    "dry_run": true,
+    "is_final_wrapup": false
+  }
+]

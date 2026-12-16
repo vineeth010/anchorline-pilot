@@ -1,0 +1,65 @@
+{
+  "edgar_8k": {
+    "trust": 1.0,
+    "tier": "primary",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-edgar_8k",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "alpaca_news": {
+    "trust": 0.9,
+    "tier": "wire/news",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-alpaca_news",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "benzinga": {
+    "trust": 0.9,
+    "tier": "wire/news",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-benzinga",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "globenewswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-globenewswire",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "prnewswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-prnewswire",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "businesswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": [],
+    "id": "SRC-businesswire",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  "fiscal_ai": {
+    "id": "SRC-fiscal_ai",
+    "created_utc": "2026-12-16T18:00:31Z",
+    "trust": 0.9,
+    "tier": "wire/news",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  }
+}

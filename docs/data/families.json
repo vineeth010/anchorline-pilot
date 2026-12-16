@@ -1,0 +1,100 @@
+[
+  {
+    "code": "F01",
+    "contribution_usd": 14000,
+    "units": 1400,
+    "id": "F01",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F02",
+    "contribution_usd": 12000,
+    "units": 1200,
+    "id": "F02",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F03",
+    "contribution_usd": 10000,
+    "units": 1000,
+    "id": "F03",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F04",
+    "contribution_usd": 9000,
+    "units": 900,
+    "id": "F04",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F05",
+    "contribution_usd": 8500,
+    "units": 850,
+    "id": "F05",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F06",
+    "contribution_usd": 8000,
+    "units": 800,
+    "id": "F06",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F07",
+    "contribution_usd": 7500,
+    "units": 750,
+    "id": "F07",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F08",
+    "contribution_usd": 7000,
+    "units": 700,
+    "id": "F08",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F09",
+    "contribution_usd": 6000,
+    "units": 600,
+    "id": "F09",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F10",
+    "contribution_usd": 5500,
+    "units": 550,
+    "id": "F10",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F11",
+    "contribution_usd": 4500,
+    "units": 450,
+    "id": "F11",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F12",
+    "contribution_usd": 3500,
+    "units": 350,
+    "id": "F12",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F13",
+    "contribution_usd": 2500,
+    "units": 250,
+    "id": "F13",
+    "created_utc": "2026-12-16T17:33:46Z"
+  },
+  {
+    "code": "F14",
+    "contribution_usd": 2000,
+    "units": 200,
+    "id": "F14",
+    "created_utc": "2026-12-16T17:33:46Z"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "edgar_8k": {
+    "trust": 1.0,
+    "tier": "primary",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  },
+  "alpaca_news": {
+    "trust": 0.9,
+    "tier": "wire/news",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  },
+  "benzinga": {
+    "trust": 0.9,
+    "tier": "wire/news",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  },
+  "globenewswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  },
+  "prnewswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  },
+  "businesswire": {
+    "trust": 0.85,
+    "tier": "wire",
+    "wins": 0,
+    "losses": 0,
+    "history": []
+  }
+}

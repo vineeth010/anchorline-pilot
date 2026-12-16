@@ -1,0 +1,16 @@
+[
+  {"code": "F01", "contribution_usd": 14000, "units": 1400},
+  {"code": "F02", "contribution_usd": 12000, "units": 1200},
+  {"code": "F03", "contribution_usd": 10000, "units": 1000},
+  {"code": "F04", "contribution_usd": 9000, "units": 900},
+  {"code": "F05", "contribution_usd": 8500, "units": 850},
+  {"code": "F06", "contribution_usd": 8000, "units": 800},
+  {"code": "F07", "contribution_usd": 7500, "units": 750},
+  {"code": "F08", "contribution_usd": 7000, "units": 700},
+  {"code": "F09", "contribution_usd": 6000, "units": 600},
+  {"code": "F10", "contribution_usd": 5500, "units": 550},
+  {"code": "F11", "contribution_usd": 4500, "units": 450},
+  {"code": "F12", "contribution_usd": 3500, "units": 350},
+  {"code": "F13", "contribution_usd": 2500, "units": 250},
+  {"code": "F14", "contribution_usd": 2000, "units": 200}
+]

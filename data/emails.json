@@ -1,0 +1,17 @@
+[
+  {
+    "id": "EML-20261216T180631Z-a9319a",
+    "created_utc": "2026-12-16T18:06:31Z",
+    "message_id": "<179744437186.19200.3905366048539992008@external-test.example.org>",
+    "from": "unauthorized.tester@example.org",
+    "subject": "Anchorline pilot rule change test (wrong sender)",
+    "received_utc": "Wed, 16 Dec 2026 18:06:11 -0000",
+    "auth_check": "sender_mismatch(unauthorized.tester@example.org!=squad_1@pg27.mesaschool.co)",
+    "classification": "rejected_sender",
+    "parsed_changes": [],
+    "rejected_changes": [],
+    "applied": false,
+    "new_rule_version": null,
+    "reply_sent": false
+  }
+]

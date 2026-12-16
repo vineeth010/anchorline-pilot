@@ -1,0 +1,25 @@
+[
+  {
+    "id": "RUN-20261216T180039Z-90d301",
+    "created_utc": "2026-12-16T18:00:39Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-16T17:58:48Z",
+    "end_utc": "2026-12-16T18:00:39Z",
+    "status": "ok",
+    "dry_run": true,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": true,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 200,
+      "step7_survivors": 52,
+      "ai_verified": 6,
+      "trades_created": 2,
+      "closest_missed": "UBS",
+      "daily_report_sent": true
+    }
+  }
+]

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anchorline Capital — News-Driven US Equities Pilot</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-block">
+        <div class="eyebrow">
+          <span class="badge badge-paper">PAPER TRADING ONLY</span>
+          <span id="pilot-window-badge" class="badge badge-neutral">Pilot: —</span>
+          <span id="rule-version-badge" class="badge badge-neutral">Rules v1</span>
+        </div>
+        <h1>Anchorline Capital <span class="subtitle">— News-Driven US Equities Pilot</span></h1>
+      </div>
+      <div class="meta-block">
+        <div class="meta-label">Last updated (IST)</div>
+        <div id="last-updated-ist" class="meta-value">Loading…</div>
+        <div id="last-run-status" class="meta-sub">—</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Dashboard persona views">
+    <div class="container tabbar-inner">
+      <button class="tab-btn active" data-tab="karthik" type="button">
+        Karthik <span class="tab-hint">Investment Head · Full Operations</span>
+      </button>
+      <button class="tab-btn" data-tab="family" type="button">
+        Client Family <span class="tab-hint">F01 Representative Sleeve</span>
+      </button>
+      <button class="tab-btn" data-tab="anand" type="button">
+        Mr Anand <span class="tab-hint">Founder · Executive Summary</span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <div id="error-banner" class="alert-error hidden"></div>
+
+    <!-- ==================== TAB 1: KARTHIK ==================== -->
+    <section id="tab-karthik" class="tab-panel active">
+      <div class="kpi-grid kpi-grid-6" id="karthik-kpis"></div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Equity Curve vs S&amp;P 500 (SPY) Baseline <span class="muted">(Start = 100)</span></h2>
+          <div class="legend">
+            <span class="legend-item"><span class="dot dot-port"></span>Anchorline Paper Portfolio</span>
+            <span class="legend-item"><span class="dot dot-spy"></span>SPY Baseline</span>
+          </div>
+        </div>
+        <div id="equity-chart-wrap" class="chart-wrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Pilot Trade Ledger &amp; Audit Trail</h2>
+          <label class="toggle-inline">
+            <input type="checkbox" id="toggle-test-trades" />
+            <span>Include pre-pilot plumbing test trades</span>
+          </label>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="trades-table">
+            <thead>
+              <tr>
+                <th>Date / ID</th>
+                <th>Symbol</th>
+                <th>Status</th>
+                <th>Size %</th>
+                <th>Entry / Exit</th>
+                <th>P&amp;L</th>
+                <th>Held</th>
+                <th>Exit</th>
+                <th>Score &amp; Source</th>
+                <th>Written Reason &amp; Verbatim News Quote</th>
+                <th>News Link</th>
+                <th>Rule</th>
+              </tr>
+            </thead>
+            <tbody id="trades-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <h2>Source Trust &amp; Closed-Trade Learning</h2>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Source</th>
+                  <th>Tier</th>
+                  <th>Current Trust</th>
+                  <th>Wins / Losses</th>
+                  <th>Recent Adjustments</th>
+                </tr>
+              </thead>
+              <tbody id="sources-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Daily Running Cost</h2>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Model</th>
+                  <th>Calls</th>
+                  <th>Tokens (In / Out)</th>
+                  <th>Actual ($)</th>
+                  <th>List Equiv ($)</th>
+                  <th>Actions / Host</th>
+                </tr>
+              </thead>
+              <tbody id="costs-tbody"></tbody>
+              <tfoot id="costs-tfoot"></tfoot>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <h2>Active Pilot Rules &amp; Email Change History</h2>
+          </div>
+          <div id="rules-current-grid" class="kv-grid"></div>
+          <h3 class="subhead">Version History</h3>
+          <div id="rules-history-list" class="stack-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Inbound Email Governance Log</h2>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Received</th>
+                  <th>Sender</th>
+                  <th>Subject</th>
+                  <th>Class</th>
+                  <th>Applied?</th>
+                </tr>
+              </thead>
+              <tbody id="emails-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Skipped News Candidates <span class="muted">(Latest 50)</span></h2>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time (UTC)</th>
+                <th>Symbols</th>
+                <th>Source</th>
+                <th>Score</th>
+                <th>Skip Reason</th>
+                <th>Headline &amp; Link</th>
+              </tr>
+            </thead>
+            <tbody id="skipped-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FAMILY F01 ==================== -->
+    <section id="tab-family" class="tab-panel">
+      <div class="family-note">
+        <strong>Illustrative Experimental Sleeve Disclosure:</strong>
+        Contributions are illustrative assumptions for the pilot. This is a paper (pretend-money) experimental sleeve, separate from the family's long-term goal-based portfolio.
+      </div>
+
+      <div class="card family-selector-card">
+        <div class="family-header-row">
+          <div>
+            <h2 id="family-title">Family F01 — Pilot Sleeve Valuation</h2>
+            <p class="muted">Mutual-fund unit accounting: $100,000 initial pool = 10,000 units at $10.0000 / unit starting NAV. Family codes only.</p>
+          </div>
+          <div class="selector-box">
+            <label for="family-select">Select Family Code</label>
+            <select id="family-select"></select>
+          </div>
+        </div>
+
+        <div class="kpi-grid kpi-grid-5" id="family-kpis"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2 id="family-positions-heading">Family F01's Proportional Share of Open Holdings</h2>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Holding</th>
+                <th>Portfolio Weight</th>
+                <th>Family Proportional Value (USD)</th>
+              </tr>
+            </thead>
+            <tbody id="family-positions-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: MR ANAND ==================== -->
+    <section id="tab-anand" class="tab-panel">
+      <div class="kpi-grid kpi-grid-4" id="anand-kpis"></div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <h2>Outcome Highlights</h2>
+          </div>
+          <div id="anand-highlights" class="kv-grid"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Oversight Committee Rules Followed <span class="muted">(Live Verification)</span></h2>
+          </div>
+          <div id="anand-compliance-list" class="compliance-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Paper trading only. Learning exercise. Not investment advice.</span>
+      <span>Anchorline Capital Pilot · Powered by Alpaca Paper API &amp; Gemini</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

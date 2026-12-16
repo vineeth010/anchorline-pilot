@@ -1,0 +1,27 @@
+{
+  "id": "meta",
+  "created_utc": "2026-12-16T17:33:46Z",
+  "starting_equity": 100000.0,
+  "starting_equity_locked": true,
+  "starting_spy_close": 693.31,
+  "account_configured": true,
+  "last_setup_utc": "2026-12-16T17:33:48Z",
+  "last_news_cursor_utc": "2026-12-16T17:32:40Z",
+  "last_edgar_cursor_utc": null,
+  "last_quiet_reason": null,
+  "account_config_snapshot": {
+    "max_margin_multiplier": "1",
+    "no_shorting": true,
+    "fractional_trading": true,
+    "suspend_trade": false
+  },
+  "last_closest_candidate": {
+    "symbol": "UBS",
+    "signal_score": 0.324,
+    "threshold": 0.35,
+    "headline": "AlphaValue/Baader Europe upgrades UBS Group AG to Buy",
+    "skip_reason": "score_below_threshold(0.324<0.350)"
+  },
+  "live_positions": [],
+  "last_nav_utc": "2026-12-16T18:06:47Z"
+}
