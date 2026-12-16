@@ -9,7 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time as dt_time, timedelta, timezone
 from typing import Any
 
 from anchorline.ai_gemini import GeminiService
@@ -314,6 +314,25 @@ def execute_job(job: str, settings: Settings | None = None) -> dict[str, Any]:
                     summary["entry_window_status"] = win_note or "market_closed"
             else:
                 summary["skipped_outside_pilot_window"] = True
+
+            # Decision D10: every intraday run at or after 19:30 UTC also executes idempotent scheduled exits
+            # so Day +2 / pilot_end exits cannot be missed if a concurrent workflow run is cancelled.
+            if now_utc.astimezone(timezone.utc).time() >= dt_time(19, 30):
+                has_open_pos = len(broker.get_positions()) > 0
+                if (in_pilot_ny and is_us_trading_day) or (
+                    current_ny_date >= pilot_end_date and has_open_pos
+                ):
+                    exited = run_scheduled_exits(
+                        settings=cfg,
+                        broker=broker,
+                        rules=rules,
+                        current_ny_date=current_ny_date,
+                        pilot_end_date=pilot_end_date,
+                        all_calendar_dates=all_calendar_dates,
+                    )
+                    learned_after = apply_learning_from_closed_trades(cfg)
+                    summary["positions_exited"] = len(exited)
+                    summary["trust_updates"] = summary.get("trust_updates", 0) + len(learned_after)
 
             record_nav_snapshot(cfg, broker)
 

@@ -40,3 +40,10 @@ All engineering and operational decisions made during the build are recorded her
 - Because `vineethj.pis@gmail.com` is an active mailbox (~18.9k existing messages in `INBOX`), `email_in.py` restricts IMAP queries to `SINCE 16-Dec-2026`.
 - Every email in the `anchorline` label and every email in `INBOX` from `RULES_FROM` is processed unconditionally. For non-`RULES_FROM` senders in `INBOX`, only messages mentioning pilot/trading terms (`anchorline`, `pilot`, `rule`, `trade`, `portfolio`, `stock`, `cap`, etc.) are logged as `rejected_sender`, preventing unrelated personal emails from ever being marked `\Seen` or committed to `data/emails.json` in the public repository.
 
+## D10. Concurrency Group Collision Fix & Redundant Intraday Exits (`PRD §6`, `§11`, founder-approved)
+- All scheduled workflows share `concurrency: { group: anchorline, cancel-in-progress: false }`. Because GitHub Actions retains only one *pending* run per concurrency group (cancelling an older pending run if a third queues while one is active), firing `intraday.yml` (`*/15`) and `exit.yml` on the same `:30` / `:00` minute could cancel a queued `exit.yml` run.
+- **Two-part fix:**
+  1. `intraday` (`main.py`) now executes the full idempotent `run_scheduled_exits` + `apply_learning_from_closed_trades` sweep on **every** intraday tick at or after `19:30 UTC` (`19:30`, `19:45`, `20:00`, `20:15`, `20:30`, `20:45 UTC`), so Day +2 and `pilot_end` exits run even if `exit.yml` is skipped or cancelled.
+  2. `exit.yml` crons are offset to `"37 19 * * 1-5"` and `"7 20 * * 1-5"` (`19:37` and `20:07` UTC) so they never share a trigger minute with `intraday.yml`.
+
+

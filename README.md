@@ -73,8 +73,8 @@ All workflows share `concurrency: { group: anchorline, cancel-in-progress: false
 | Workflow | Cron (UTC) | IST Equivalent | Purpose |
 |---|---|---|---|
 | `.github/workflows/pre_open.yml` | `0 12 * * 1-5`, `45 12 * * 1-5`, `30 3 * * 2-6` | 5:30 pm / 6:15 pm IST (+ 9:00 am IST final wrap-up) | Poll inbound rule emails, preview pre-market catalysts, send daily evening report once per IST date |
-| `.github/workflows/intraday.yml` | `*/15 14-20 * * 1-5` | Every 15 min, 8:00 pm – 2:45 am IST | Poll inbound emails, sync fills & learning, enforce caps/rule exits, score news & place bracket buys (`14:45–19:30 UTC`; `≤ 17:00 UTC` on final day) |
-| `.github/workflows/exit.yml` | `30 19 * * 1-5`, `0 20 * * 1-5` | 1:00 am / 1:30 am IST | Close positions reaching Day +2 (and close **all** positions on `pilot.end`), sweep orphan orders, update source trust |
+| `.github/workflows/intraday.yml` | `*/15 14-20 * * 1-5` | Every 15 min, 8:00 pm – 2:45 am IST | Poll inbound emails, sync fills & learning, enforce caps/rule exits, score news & place bracket buys (`14:45–19:30 UTC`; `≤ 17:00 UTC` on final day), and run scheduled exits on every tick `≥ 19:30 UTC` |
+| `.github/workflows/exit.yml` | `37 19 * * 1-5`, `7 20 * * 1-5` | 1:07 am / 1:37 am IST | Dedicated offset exit runs: close positions reaching Day +2 (and close **all** positions on `pilot.end`), sweep orphan orders, update source trust |
 | `.github/workflows/pages.yml` | Push to `docs/**` + `workflow_dispatch` | On demand | Publish `docs/` static dashboard to GitHub Pages |
 
 ---

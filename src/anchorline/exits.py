@@ -36,6 +36,20 @@ def run_scheduled_exits(
     trades: list[dict[str, Any]] = read_json(trades_path, default=[])
     positions_by_sym = {p.symbol: p for p in broker.get_positions()}
 
+    # Guard against duplicate market sells if an exit market sell is already in flight
+    open_orders = broker.get_orders(status="open", nested=False)
+    inflight_market_sells: set[str] = set()
+    for o in open_orders:
+        o_sym = str(getattr(o, "symbol", "") or "").upper()
+        o_side = (o.side.value if hasattr(o.side, "value") else str(o.side)).lower()
+        raw_t: Any = getattr(o, "type", None) or getattr(o, "order_type", "")
+        o_type = str(getattr(raw_t, "value", raw_t)).lower()
+        if o_sym and o_side == "sell" and o_type == "market":
+            inflight_market_sells.add(o_sym)
+
+    all_orders = broker.get_orders(status="all", nested=False, limit=200)
+    existing_cids = {str(getattr(o, "client_order_id", "") or "") for o in all_orders}
+
     # Simplified rule (Decision D6): max hold at exit run is min(2, rules["max_hold_days"])
     max_hold_limit = min(2, max(1, int(rules.get("max_hold_days", 3))))
     is_pilot_end = force_close_all or (current_ny_date >= pilot_end_date)
@@ -48,6 +62,8 @@ def run_scheduled_exits(
             continue
 
         sym = str(trade.get("symbol") or "").upper()
+        if sym in inflight_market_sells:
+            continue
         pos = positions_by_sym.get(sym)
         if pos is None or pos.qty <= 0:
             continue
@@ -65,7 +81,13 @@ def run_scheduled_exits(
         if exit_reason is None:
             continue
 
-        cid = f"{trade['id']}-EXIT-{exit_reason.upper()}"
+        base_cid = f"{trade['id']}-EXIT-{exit_reason.upper()}"
+        cid = base_cid
+        attempt_idx = 2
+        while cid in existing_cids:
+            cid = f"{base_cid}-R{attempt_idx}"
+            attempt_idx += 1
+
         sell_res = broker.submit_market_sell(sym, pos.qty, client_order_id=cid)
         if sell_res:
             trade["pending_exit_reason"] = exit_reason
