@@ -34,5 +34,23 @@
     "summary": {
       "dashboard_synced": true
     }
+  },
+  {
+    "id": "RUN-20261216T182336Z-82a182",
+    "created_utc": "2026-12-16T18:23:36Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-16T18:23:34Z",
+    "end_utc": "2026-12-16T18:23:36Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
