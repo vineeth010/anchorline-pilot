@@ -52,5 +52,22 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20261216T182444Z-bbb929",
+    "created_utc": "2026-12-16T18:24:44Z",
+    "job": "exit",
+    "start_utc": "2026-12-16T18:24:43Z",
+    "end_utc": "2026-12-16T18:24:44Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
