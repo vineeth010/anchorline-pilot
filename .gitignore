@@ -155,6 +155,8 @@ activemq-data/
 !.env.example
 .envrc
 .venv
+.vercel/
+docs/.vercel/
 env/
 venv/
 ENV/
