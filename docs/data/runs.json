@@ -212,5 +212,29 @@
       "closest_missed": "SNY",
       "daily_report_sent": false
     }
+  },
+  {
+    "id": "RUN-20261217T185351Z-783bae",
+    "created_utc": "2026-12-17T18:53:51Z",
+    "job": "intraday",
+    "start_utc": "2026-12-17T18:51:57Z",
+    "end_utc": "2026-12-17T18:53:51Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "fetched_news": 210,
+      "step7_survivors": 50,
+      "ai_verified": 3,
+      "trades_created": 0,
+      "closest_missed": "ARQQ"
+    }
   }
 ]
