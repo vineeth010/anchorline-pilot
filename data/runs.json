@@ -189,5 +189,28 @@
       "closest_missed": "IBKR",
       "daily_report_sent": false
     }
+  },
+  {
+    "id": "RUN-20261217T180620Z-8c4fe8",
+    "created_utc": "2026-12-17T18:06:20Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-17T18:03:54Z",
+    "end_utc": "2026-12-17T18:06:20Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 210,
+      "step7_survivors": 52,
+      "ai_verified": 7,
+      "trades_created": 2,
+      "closest_missed": "SNY",
+      "daily_report_sent": false
+    }
   }
 ]

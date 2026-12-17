@@ -6,7 +6,7 @@
   "starting_spy_close": 693.31,
   "account_configured": true,
   "last_setup_utc": "2026-12-16T17:33:48Z",
-  "last_news_cursor_utc": "2026-12-17T17:31:53Z",
+  "last_news_cursor_utc": "2026-12-17T18:02:25Z",
   "last_edgar_cursor_utc": null,
   "last_quiet_reason": null,
   "account_config_snapshot": {
@@ -16,12 +16,12 @@
     "suspend_trade": false
   },
   "last_closest_candidate": {
-    "symbol": "IBKR",
-    "signal_score": 0.324,
+    "symbol": "SNY",
+    "signal_score": 0.306,
     "threshold": 0.35,
-    "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
-    "skip_reason": "score_below_threshold(0.324<0.350)"
+    "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+    "skip_reason": "score_below_threshold(0.306<0.350)"
   },
   "live_positions": [],
-  "last_nav_utc": "2026-12-17T17:34:53Z"
+  "last_nav_utc": "2026-12-17T18:06:19Z"
 }
