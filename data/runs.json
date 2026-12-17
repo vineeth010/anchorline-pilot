@@ -257,5 +257,22 @@
       "entry_window_status": "after_entry_window_utc(22:41>19:30)",
       "positions_exited": 0
     }
+  },
+  {
+    "id": "RUN-20261217T230042Z-2672a9",
+    "created_utc": "2026-12-17T23:00:42Z",
+    "job": "exit",
+    "start_utc": "2026-12-17T23:00:41Z",
+    "end_utc": "2026-12-17T23:00:42Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "positions_exited": 0
+    }
   }
 ]
