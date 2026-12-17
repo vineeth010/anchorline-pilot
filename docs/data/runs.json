@@ -143,5 +143,28 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20261217T101729Z-fc8505",
+    "created_utc": "2026-12-17T10:17:29Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-17T10:16:53Z",
+    "end_utc": "2026-12-17T10:17:29Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 210,
+      "step7_survivors": 16,
+      "ai_verified": 2,
+      "trades_created": 2,
+      "closest_missed": null,
+      "daily_report_sent": true
+    }
   }
 ]
