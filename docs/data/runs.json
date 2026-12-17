@@ -126,5 +126,22 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20261217T012347Z-e11999",
+    "created_utc": "2026-12-17T01:23:47Z",
+    "job": "exit",
+    "start_utc": "2026-12-17T01:23:47Z",
+    "end_utc": "2026-12-17T01:23:47Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
