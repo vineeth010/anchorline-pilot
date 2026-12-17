@@ -1,20 +1,26 @@
-[
-  {
-    "id": "COST-2026-12-16",
-    "created_utc": "2026-12-16T17:59:16Z",
-    "updated_utc": "2026-12-16T18:00:31Z",
-    "date": "2026-12-16",
-    "model": "gemini-3.8-flash",
-    "models_used": [
-      "gemini-3.8-flash"
-    ],
-    "on_free_tier": true,
-    "calls": 6,
-    "input_tokens": 12569,
-    "output_tokens": 13689,
-    "gemini_cost_usd": 0.0,
-    "list_price_equiv_usd": 0.06076,
-    "github_actions_usd": 0.0,
-    "hosting_usd": 0.0
+{
+  "models": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-2.5-flash-lite"
+  ],
+  "on_free_tier": true,
+  "default_pricing_per_million_usd": {
+    "input": 0.75,
+    "output": 3.75
+  },
+  "model_pricing_per_million_usd": {
+    "gemini-3.8-flash": {
+      "input": 0.75,
+      "output": 3.75
+    },
+    "gemini-3.6-flash": {
+      "input": 0.75,
+      "output": 3.75
+    },
+    "gemini-2.5-flash-lite": {
+      "input": 0.1,
+      "output": 0.4
+    }
   }
-]
+}
