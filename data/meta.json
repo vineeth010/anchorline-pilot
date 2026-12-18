@@ -6,7 +6,7 @@
   "starting_spy_close": 693.31,
   "account_configured": true,
   "last_setup_utc": "2026-12-16T17:33:48Z",
-  "last_news_cursor_utc": "2026-12-18T09:32:17Z",
+  "last_news_cursor_utc": "2026-12-18T17:03:34Z",
   "last_edgar_cursor_utc": null,
   "last_quiet_reason": null,
   "account_config_snapshot": {
@@ -16,12 +16,12 @@
     "suspend_trade": false
   },
   "last_closest_candidate": {
-    "symbol": "ARQQ",
-    "signal_score": 0.3443,
-    "threshold": 0.35,
-    "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
-    "skip_reason": "score_below_threshold(0.344<0.350)"
+    "symbol": "NOK",
+    "signal_score": 0.2835,
+    "threshold": 0.2975,
+    "headline": "Nokia Participates in CENGN Living Lab Smart Building Project",
+    "skip_reason": "score_below_threshold(0.283<0.297)"
   },
   "live_positions": [],
-  "last_nav_utc": "2026-12-18T09:57:14Z"
+  "last_nav_utc": "2026-12-18T17:18:20Z"
 }

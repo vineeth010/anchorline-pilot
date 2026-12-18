@@ -13,5 +13,31 @@
     "applied": false,
     "new_rule_version": null,
     "reply_sent": false
+  },
+  {
+    "id": "EML-20261218T171557Z-78e0a7",
+    "created_utc": "2026-12-18T17:15:46Z",
+    "message_id": "<CAM5Wtmb5zV-QUTuLmpqGX8g8QnCb-xxuB39200oD=4mOW5Kw=A@mail.gmail.com>",
+    "from": "squad_1@pg27.mesaschool.co",
+    "subject": "Change to pilot conditions: 5% limit per stock",
+    "received_utc": "Fri, 18 Dec 2026 09:57:14 -0500",
+    "auth_check": "verified",
+    "classification": "rule_change",
+    "summary": "Pilot maximum position limit (abs_cap_pct) reduced from 10% to 5% effective Monday, December 21, 2026.",
+    "parsed_changes": [
+      {
+        "key": "abs_cap_pct",
+        "old": 10.0,
+        "new": 5.0,
+        "quote": "no single stock may be more than 5% of the portfolio (it was 10%). This applies to new purchases and to anything you already hold."
+      }
+    ],
+    "rejected_changes": [],
+    "unclear_points": [
+      "Whether entry_cap_pct is also explicitly adjusted or automatically constrained by the new 5% absolute cap."
+    ],
+    "applied": true,
+    "new_rule_version": 2,
+    "reply_sent": true
   }
 ]
