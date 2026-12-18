@@ -38,18 +38,18 @@
   {
     "id": "COST-2026-12-18",
     "created_utc": "2026-12-18T09:57:14Z",
-    "updated_utc": "2026-12-18T17:18:19Z",
+    "updated_utc": "2026-12-18T17:56:18Z",
     "date": "2026-12-18",
     "model": "gemini-3.8-flash",
     "models_used": [
       "gemini-3.8-flash"
     ],
     "on_free_tier": true,
-    "calls": 9,
-    "input_tokens": 19577,
-    "output_tokens": 23786,
+    "calls": 15,
+    "input_tokens": 32999,
+    "output_tokens": 40390,
     "gemini_cost_usd": 0.0,
-    "list_price_equiv_usd": 0.103881,
+    "list_price_equiv_usd": 0.176212,
     "github_actions_usd": 0.0,
     "hosting_usd": 0.0
   }
