@@ -384,5 +384,26 @@
       "trades_created": 0,
       "closest_missed": "MAR"
     }
+  },
+  {
+    "id": "RUN-20261218T222821Z-9454ac",
+    "created_utc": "2026-12-18T22:28:21Z",
+    "job": "intraday",
+    "start_utc": "2026-12-18T22:28:17Z",
+    "end_utc": "2026-12-18T22:28:21Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "entry_window_status": "after_entry_window_utc(22:28>19:30)",
+      "positions_exited": 0
+    }
   }
 ]
