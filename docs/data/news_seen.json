@@ -2938,5 +2938,2915 @@
     "signal_score": 0.144,
     "decision": "skipped",
     "skip_reason": "score_below_threshold(0.144<0.350)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-942317",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147491897",
+    "url_hash": "1c8980f1ed713a79",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/sharon-ai-erhaelt-von-brookfield-eine-mit-gpus-besicherte-kreditlinie-ueber-400-mio-usd-ce7850d2d98ffe21",
+    "headline": "Brookfield Provides $400 Million GPU-Backed Credit Line to Sharon AI",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BEP.UN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BEP.UN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-5ee5ba",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0000080661-26-000396",
+    "url_hash": "36f2ddf83a85aa7d",
+    "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
+    "headline": "PROGRESSIVE CORP/OH/ (PGR) SEC Form 8-K: Item 7.01 (Regulation FD Disclosure), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "PGR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "traded_within_3_days:PGR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7f6afd",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545694",
+    "url_hash": "1162c467b0118fcd",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424343/0/en/inside-information-negative-profit-warning-lassila-tikanoja-revises-its-outlook-for-2026-net-sales-are-estimated-to-be-eur-425-435-million-and-adjusted-ebita-eur-29-32-million.html",
+    "headline": "Lassila & Tikanoja Revises 2026 Outlook Following Profitability Issues in Construction Project",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LASTIK"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:LASTIK"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-92e9a1",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545695",
+    "url_hash": "b29f963f0a5fba68",
+    "url": "https://www.moomoo.com/ja/news/post/1008014112",
+    "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EQNR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "traded_within_3_days:EQNR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-15ad27",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545696",
+    "url_hash": "90153f29c73afc69",
+    "url": "https://www.investegate.co.uk/announcement/rns/rotork--ror/holding-s-in-company/9933673",
+    "headline": "Société Générale Increases Stake in Rotork P.L.C.",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GLE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:GLE"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4edaf0",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545698",
+    "url_hash": "83527e16122e37a0",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+    "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+    "source": "fiscal_ai",
+    "symbols": [
+      "E"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:E"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-bda27f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545699",
+    "url_hash": "27730ddb17916ecc",
+    "url": "https://www.finanzen.net/nachricht/aktien/bundesnetzagentur-genehmigt-neue-brief-und-privatpaket-portos-vorlaeufig-16124839",
+    "headline": "German Federal Network Agency Provisionally Approves Higher Postage Rates for Deutsche Post",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DHL"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DHL"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e6b464",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147546635",
+    "url_hash": "e593cf619f5b7ea2",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Fnyheter%2Fsaabs-miljardorder-brasilien-bestaller-ytterligare-16-gripen-e-2026-12-18",
+    "headline": "Revenio Group Corporation: Notification of Change in Holdings",
+    "source": "fiscal_ai",
+    "symbols": [
+      "REG1V"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:REG1V"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-120a14",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147546634",
+    "url_hash": "f121fa1409023e24",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f0d9c327-2ff7-4750-8584-76e3fabb777c",
+    "headline": "Revenio Group Corporation: Managers' Transactions",
+    "source": "fiscal_ai",
+    "symbols": [
+      "REG1V"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:REG1V"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-54189b",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147546636",
+    "url_hash": "d3f559a1bec0e8ae",
+    "url": "https://www.marketscreener.com/news/lindex-group-secures-eur90-million-revolving-credit-facility-ce7850d2d988f424",
+    "headline": "Lindex Group Secures EUR 90 Million Revolving Credit Facility",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LINDEX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:LINDEX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ed0775",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001193125-26-502461",
+    "url_hash": "f9de1eb1dad9c82b",
+    "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+    "headline": "SAN JUAN BASIN ROYALTY TRUST (SJT) SEC Form 8-K: Item 2.02 (Results of Operations and Financial Condition), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "SJT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "etf_or_fund_excluded:SJT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-161b08",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147573842",
+    "url_hash": "b8f59c3c51a4be9c",
+    "url": "https://ayondo.com/en/bwr/US45866F1049/intercontinental-exchange/intercontinental-exchange-completes-acquisition-of-marketaxess-creating-a-premier-fixed-income-marketplace-20261217751978r1",
+    "headline": "Intercontinental Exchange Completes Acquisition of MarketAxess",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ICE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "traded_within_3_days:ICE"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-66f6f8",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147574803",
+    "url_hash": "e8964ecdca28c568",
+    "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-at-t-to-30-from-27-ce7850d2d889f425",
+    "headline": "Goldman Sachs Adjusts Price Target on AT&T to $30",
+    "source": "fiscal_ai",
+    "symbols": [
+      "T"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:T"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-bbbe8c",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147574811",
+    "url_hash": "81fa5c2a87afbf1c",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F2_cff74fab-9868-4128-8c08-3548fe6332a7",
+    "headline": "Elisa Appoints Milena Hæggström as New Head of Investor Relations",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ELISA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ELISA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-bd7916",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001174947-26-001057",
+    "url_hash": "63d3e5e76a351f6c",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm",
+    "headline": "ENB Financial Corp (ENBP) SEC Form 8-K: Item 5.02 (Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "ENBP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ENBP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-c91c55",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001193125-26-502578",
+    "url_hash": "cc55a8957b8d99eb",
+    "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+    "headline": "PermRock Royalty Trust (PRT) SEC Form 8-K: Item 2.02 (Results of Operations and Financial Condition), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "PRT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "etf_or_fund_excluded:PRT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e9457d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602891",
+    "url_hash": "dfb2e5805e96ce83",
+    "url": "https://www.outlookbusiness.com/spotlight/news-wire/indias-kachra-seth-turns-500-tonnes-of-mumbais-food-waste-into-bioenergy-feedstock",
+    "headline": "Clean Geosphere Supplies Food Waste Slurry to Reliance Bio Energy",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RELIANCE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:RELIANCE"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7e234c",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602894",
+    "url_hash": "34a379e78e8a2445",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F21_a2bb549b-a3ce-47c5-99c7-7c3320ac226b",
+    "headline": "Entra ASA Receives Approval for Renewed Base Prospectus",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ENTRA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ENTRA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ddee28",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602893",
+    "url_hash": "fe9f228ebee286ed",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/douglas-ag.htm",
+    "headline": "Douglas AG Reports Recent Director's Dealings",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DOU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DOU"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-9d66a3",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602895",
+    "url_hash": "e0d43fb77aaee890",
+    "url": "https://www.barchart.com/press-releases/9347856/ubs-names-chris-dimuria-as-east-division-director",
+    "headline": "UBS Wealth Management USA Appoints Chris DiMuria as East Division Director",
+    "source": "fiscal_ai",
+    "symbols": [
+      "UBS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "traded_within_3_days:UBS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-273cd6",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602899",
+    "url_hash": "4fdcbba1029fb570",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-emerald-horizon-ag-other-issuer-company-information-1036847154",
+    "headline": "Emerald Horizon AG Announces Share Buyback Authorization",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SMRX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SMRX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-83796a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602898",
+    "url_hash": "48a09a29f55e7fd8",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bezirksgericht-hinwil-schickt-spital-wetzikon-zh-in-konkurs-1036847075",
+    "headline": "AEVIS VICTORIA SA Subsidiaries Pursue Acquisition of GZO Spital Wetzikon Following Bankruptcy",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AEVS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:AEVS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b31ff6",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602897",
+    "url_hash": "e1fc8846db0dc2bc",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-verwaltungsrat-von-gft-technologies-verlangert-vertrag-von-ceo-marco-santos-bis-ende-2031-1036847023",
+    "headline": "GFT Technologies Extends CEO Marco Santos' Contract Until End of 2031",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GFT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:GFT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7f2066",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602901",
+    "url_hash": "b61110458801a38d",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-higher-medication-co-payments-from-2027-shop-apotheke-continues-to-fully-cover-co-payments-on-first-e-prescription-orders--1036847094",
+    "headline": "Redcare Pharmacy Announces Continued Co-Payment Savings for German E-Prescription Customers in 2027",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RDC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:RDC"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-9a4e3e",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602902",
+    "url_hash": "d3939687868ee55a",
+    "url": "https://live.euronext.com/nb/markets/oslo/equities/company-news",
+    "headline": "Employee Savings Program Enrollment Concluded at SpareBank 1 Ringerike Hadeland",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RING"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "etf_or_fund_excluded:RING"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7bd2f5",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602906",
+    "url_hash": "82218826d70a505d",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-powersoft-alantra-conferma-il-buy-202612181436022380",
+    "headline": "Alantra Maintains Buy Rating on Powersoft",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ALNT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:ALNT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-116829",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602905",
+    "url_hash": "5a73bb14b6c1f918",
+    "url": "https://www.finanzen.at/nachrichten/aktien/eni-aktie-im-aufwind-eu-kommission-genehmigt-uebernahme-von-oil!-tankstellenkette-1036847269",
+    "headline": "Enilive Acquires OIL! Tank Station Chain from Prax",
+    "source": "fiscal_ai",
+    "symbols": [
+      "E"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:E"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-39a96b",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602904",
+    "url_hash": "513700fd879ee7ba",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424230/0/en/dfds-appoints-new-head-of-ferry-division.html",
+    "headline": "DFDS Appoints Maximilian Rothkopf as Head of Ferry Division",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DFDS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DFDS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-23bc74",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602903",
+    "url_hash": "7eae955bb706692b",
+    "url": "https://www.pap.pl/mediaroom/przelom-dla-polskiego-przemyslu-obronnego-niewiadow-polska-grupa-militarna-sa-zakonczyla",
+    "headline": "Niewiadów Polska Grupa Militarna Completes Technical Acceptance of 155mm Ammunition Production Lines",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GNS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:GNS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-c1ad7a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602908",
+    "url_hash": "4b065c1c2c58f6bc",
+    "url": "https://pap-mediaroom.pl/biznes-i-finanse/asseco-bs-sa-322026-powiadomienie-o-transakcji-w-trybie-art-19-mar",
+    "headline": "Asseco Business Solutions S.A. Receives Notification of Insider Transaction",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ABS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ABS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-3cecd4",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602907",
+    "url_hash": "c3961a85ddd153b1",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424521/0/en/regulatory-announcement-no-33-financial-calendar-2027.html",
+    "headline": "InstallatørGruppen A/S Announces 2027 Financial Calendar",
+    "source": "fiscal_ai",
+    "symbols": [
+      "IG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:IG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e07b00",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602912",
+    "url_hash": "31dbbee4c76ecc9e",
+    "url": "https://www.investor-sms.de/gerresheimer-aktie-dz-bank-schiebt-fairen-wert-auf-40-euro/",
+    "headline": "DZ Bank Adjusts Fair Value for Gerresheimer",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GXI"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:GXI"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-2b6d94",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602914",
+    "url_hash": "71e4a9d0450825f5",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bezirksgericht-hinwil-schickt-spital-wetzikon-zh-in-konkurs-1036847162",
+    "headline": "Infracore SA Potential Acquisition of GZO Spital Wetzikon Assets Following Bankruptcy Filing",
+    "source": "fiscal_ai",
+    "symbols": [
+      "INFRAC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:INFRAC"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b658e9",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602913",
+    "url_hash": "6386eb850d3481a2",
+    "url": "https://www.morningstar.com/news/accesswire/1555550msn/notice-of-extra-general-meeting-in-hacksaw-ab",
+    "headline": "Notice of Extra General Meeting for Hacksaw AB",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HACK"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HACK"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d4ae60",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602916",
+    "url_hash": "8ec1c74205d4bfd9",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ernst-russ-ag-continues-diversification-and-rejuvenation-of-its-fleet-1036846715",
+    "headline": "Ernst Russ AG Expands Bulker Fleet and Sells Container Vessel",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ERAG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ERAG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e1242d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602915",
+    "url_hash": "99cdb10234b1e893",
+    "url": "https://www.finanzen.at/nachrichten/aktien/dfb-starkt-bundesliga-gruppe-bei-50+1-regel-1036847179",
+    "headline": "Borussia Dortmund Welcomes DFB Resolution Supporting 50+1 Rule",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BVB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BVB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-798e1f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602918",
+    "url_hash": "0afdf2200944db54",
+    "url": "https://www.onvista.de/news/2026/12-18-eqs-news-first-capital-partner-gmbh-veroeffentlicht-angebotsunterlage-fuer-freiwilliges-teilerwerbsangebot-an-die-aktionaere-der-patrizia-se-annahmefrist-beginnt-0-37-26594433",
+    "headline": "First Capital Partner GmbH Publishes Partial Offer for PATRIZIA SE Shares",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PAT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:PAT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7da1f8",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602917",
+    "url_hash": "c51f18aab5212d23",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_be59f447-379a-4137-945f-33df400bba58",
+    "headline": "Pareto Securities Raises Price Target for Instalco",
+    "source": "fiscal_ai",
+    "symbols": [
+      "INSTAL"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:INSTAL"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7459ab",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602921",
+    "url_hash": "a2891478562f9304",
+    "url": "https://www.moomoo.com/hans/news/post/1008057379/infineon-says-german-court-upholds-patent-in-legal-case-against",
+    "headline": "Infineon Technologies AG Wins Patent Ruling Against Innoscience",
+    "source": "fiscal_ai",
+    "symbols": [
+      "IFX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:IFX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b2af4c",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602922",
+    "url_hash": "3f8f029ddf14c458",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_ddd1e3d8-a066-4567-971e-78c91a50afd6",
+    "headline": "Arctic Securities Initiates Coverage of ITAB Group with Buy Rating",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ITAB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ITAB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-659709",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602923",
+    "url_hash": "e5e2f675c0d7c615",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_3c4ab51b-b27b-4edf-90eb-8d2503d71118",
+    "headline": "Notice of Extra General Meeting in Nordrest Holding AB",
+    "source": "fiscal_ai",
+    "symbols": [
+      "NREST"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:NREST"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d604ce",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602928",
+    "url_hash": "5c782a90c739cc3d",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/schweizerische-nationalbank-aktie-bundesrat-bestatigt-direktorium-fuer-neue-amtsperiode-1036847254",
+    "headline": "Swiss Federal Council Reappoints SNB Governing Board",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SNBN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SNBN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-582c75",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602926",
+    "url_hash": "f8d826fc06c55889",
+    "url": "https://www.finanzen.at/analyse/singulus-technologies-buy-1125594",
+    "headline": "Analyst Firm MPCM Raises Price Target for Singulus Technologies AG",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SNG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SNG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-a5c2b4",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602925",
+    "url_hash": "6cf54a95aff4b934",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424437/0/fr/atos-group-nomme-mahesh-chandra-directeur-am%C3%A9rique-du-nord.html",
+    "headline": "Atos Group Appoints Mahesh Chandra as Head of North America",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ATO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:ATO"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7e9424",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603935",
+    "url_hash": "311de073cbb5b3c1",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_c02cac92-3ef4-4800-8557-a556f81d8d4e",
+    "headline": "Rejlers and Multiconsult Proceed with Merger Following Regulatory Approvals",
+    "source": "fiscal_ai",
+    "symbols": [
+      "REJL.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:REJL.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-6edca4",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603937",
+    "url_hash": "9413237766b44154",
+    "url": "https://www.moomoo.com/hans/news/post/1008029344/market-chatter-boeing-airbus-aircraft-deliveries-to-vietjet-set-to",
+    "headline": "VietJet Resumes Aircraft Deliveries from Airbus and Boeing Following Settlement",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AIR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:AIR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-f4c475",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603936",
+    "url_hash": "9e63be759c686ac8",
+    "url": "https://www.marketscreener.com/news/airbus-delivers-first-of-two-a350-900-aircraft-to-new-caledonia-s-aircalin-ce7850d2db8ef32d",
+    "headline": "Airbus Delivers First of Two A350-900 Aircraft to Aircalin",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AIR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:AIR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7a4a89",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603939",
+    "url_hash": "94402881a3e0bb59",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_f1ce8023-17e8-4ccd-97ff-5959961275e8",
+    "headline": "Board member of Haypp Group resigns at own request",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HAYPP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HAYPP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-82c025",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603942",
+    "url_hash": "3d1ea568ad1fad9a",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F1_22a81a34-2275-4af9-8d66-8aff51c5acb5",
+    "headline": "SB1 Markets Initiates Coverage of Hemnet with Sell Recommendation",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HEM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HEM"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-795fa0",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603941",
+    "url_hash": "2cc432bf5affdb18",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_1a7b46f7-8603-4839-8a61-781d1b001c55",
+    "headline": "Linc Rejects ANI Pharmaceuticals' Takeover Bid for Egetis Therapeutics",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EGTX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:EGTX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-c3d590",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603945",
+    "url_hash": "7f9111d10e55f272",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/end-r-uebernimmt-baeckstroem-anlaeggning-fuer-620-mio-sek-ce7850ddd18bff24",
+    "headline": "Endúr Acquires Bäckström Anläggning for 620 Million SEK",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ENDUR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ENDUR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-28fcdb",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603947",
+    "url_hash": "f38cb1e6e4c06c5f",
+    "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_4a3d6b11-14e1-49ed-bcb7-033e66c67c31",
+    "headline": "Blackrock Investment Management Ceases Public Short Position in Coffee Stain Group",
+    "source": "fiscal_ai",
+    "symbols": [
+      "COFFEE.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:COFFEE.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-0a9845",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603946",
+    "url_hash": "e945bfb3dca654dd",
+    "url": "https://www.marketscreener.com/news/eu-approves-vicinity-energy-s-purchase-by-antin-infrastructure-partners-harrison-street-am-kenon-ce7850d2d981f122",
+    "headline": "EU Approves Vicinity Energy's Purchase by Antin Infrastructure Partners",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ANTIN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ANTIN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4659d2",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603949",
+    "url_hash": "5004c75efb7c526e",
+    "url": "https://www.marketscreener.com/news/uk-minister-agrees-to-release-bae-systems-from-undertakings-for-1999-acquisition-ce7850d2db8ff027",
+    "headline": "UK Government Releases BAE Systems from 1999 Acquisition Undertakings",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BA."
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BA."
+  },
+  {
+    "id": "SEEN-20261218T184123Z-395f6f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603950",
+    "url_hash": "a594468151320635",
+    "url": "https://www.marketscreener.com/news/attendo-s-climate-targets-win-sbti-validation-ce7850ddd180f423",
+    "headline": "Attendo's Climate Targets Win SBTi Validation",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ATT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ATT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-1de204",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603951",
+    "url_hash": "334410aff6ff84fc",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/emilshus-uebernimmt-sechs-schwedische-gewerbeimmobilien-fuer-276-mio-sek-ce7850ddd08bff2c",
+    "headline": "Emilshus Acquires Six Commercial Properties in Sweden",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EMIL.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:EMIL.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-33dfaa",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603952",
+    "url_hash": "e20c18c3b900b9c6",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/truecaller-uebernimmt-indischen-entwickler-des-ki-telefonassistenten-taskgenie-ce7850ddd18ef723",
+    "headline": "Truecaller Acquires Indian AI Phone Assistant Developer TaskGenie",
+    "source": "fiscal_ai",
+    "symbols": [
+      "TRUE.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:TRUE.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e65e06",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147603953",
+    "url_hash": "e6cb736800fdd84d",
+    "url": "https://www.marketscreener.com/news/multiconsult-rejlers-merger-set-to-close-in-january-2027-ce7850ddd18df423",
+    "headline": "Multiconsult and Rejlers Merger Receives Required Clearances",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MULTI"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:MULTI"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-150b91",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001193125-26-502649",
+    "url_hash": "1be7304af74ae9ae",
+    "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+    "headline": "CROSS TIMBERS ROYALTY TRUST (CRT) SEC Form 8-K: Item 2.02 (Results of Operations and Financial Condition), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "CRT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "etf_or_fund_excluded:CRT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b3188b",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633684",
+    "url_hash": "59b05a3d8c6ef0cd",
+    "url": "https://www.finanzen.ch/nachrichten/konjunktur/heineken-verkauft-eichhofareal-an-die-stadt-luzern-1036847226",
+    "headline": "Heineken Sells Eichhof Site in Lucerne to the City",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HEIA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HEIA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7d0033",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633687",
+    "url_hash": "c33ff462a584c1ad",
+    "url": "https://www.finanzen.at/nachrichten/aktien/probebohrungen-fuer-geothermieprojekt-tiefenkraft-fuer-graz-gestartet-1036847377",
+    "headline": "OMV Launches Test Drilling for \"Tiefenkraft\" Geothermal Project",
+    "source": "fiscal_ai",
+    "symbols": [
+      "OMV"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:OMV"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ff826a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633686",
+    "url_hash": "5ad6762f5099f628",
+    "url": "https://cioinfluence.com/end-point-security/hiya-partners-with-orange-to-bring-branded-calling-to-over-half-of-french-subscribers/",
+    "headline": "Hiya and Orange Partner to Expand Branded Calling in France",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:EN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-763046",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633688",
+    "url_hash": "3e3bad40fbbb1816",
+    "url": "https://www.finanznachrichten.de/nachrichten-aktien/henkel-ag-co-kgaa.htm",
+    "headline": "Henkel and Beiersdorf Invest in IonKraft Series A Funding",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HEN3"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HEN3"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-230f4a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633690",
+    "url_hash": "1cce0a7d63a2b60a",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
+    "headline": "Wolters Kluwer Acquires Dutch Legal AI Startup Zeno",
+    "source": "fiscal_ai",
+    "symbols": [
+      "WKL"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:WKL"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-a800ea",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633689",
+    "url_hash": "134200d7a5fc13b2",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036846766",
+    "headline": "LEG Immobilien SE: Release of a Voting Rights Announcement",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LEG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:LEG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-366dfa",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633691",
+    "url_hash": "58d2bdbe8710ea9b",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-nvr-basf-se-release-according-to-article-41-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036847130",
+    "headline": "BASF SE Announces Total Number of Voting Rights",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BAS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BAS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7fa8dc",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633692",
+    "url_hash": "1084ffc2733c1d9f",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424554/0/en/dsv-1187-major-shareholder-announcement.html",
+    "headline": "DSV A/S Announces Major Shareholder Disclosure",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DSV"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DSV"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-59161d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633696",
+    "url_hash": "d062bf4ae9bbf6b0",
+    "url": "https://themalaysianreserve.com/2026/12/18/spain-hit-by-series-of-cyberattacks/",
+    "headline": "Aena Reports Cyberattack and Data Leak",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AENA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:AENA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-bd1001",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633695",
+    "url_hash": "16b7099ce18c0c76",
+    "url": "https://www.outlookbusiness.com/spotlight/news-wire/313-parul-university-students-secure-job-placements-across-capgemini-collabera-product-squad-and-mu-sigma",
+    "headline": "Parul University students secure 215 job placements at Capgemini",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CAP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:CAP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-aafcad",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633694",
+    "url_hash": "12ce64b25df4004f",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bernstein-research-veroeffentlicht-bewertung-mercedes-benz-group-ex-daimler-aktie-mit-underperform-1036847062",
+    "headline": "Bernstein Research Maintains 'Underperform' Rating on Mercedes-Benz",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MBG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:MBG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ccf009",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633693",
+    "url_hash": "f2d636a7d517ec0b",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424571/0/fr/foresti%C3%A8re-equatoriale-cession-de-la-participation-dans-soci%C3%A9t%C3%A9-bordelaise-africaine.html",
+    "headline": "La Forestière Équatoriale Divests Stake in Société Bordelaise Africaine",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BOL"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BOL"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d53f21",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633697",
+    "url_hash": "9a67dff55f015c56",
+    "url": "https://www.prnewswire.com/news-releases/sopra-steria-sustains-its-climate-trajectory-with-a-tenth-consecutive-cdp-a-score-302971784.html",
+    "headline": "Sopra Steria Receives Tenth Consecutive 'A' Score from CDP for Climate Action",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SOP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SOP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ddbeb8",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633699",
+    "url_hash": "f300d27f925c5769",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424309/0/en/medidata-named-a-leader-in-everest-group-s-2026-life-sciences-clinical-data-analytics-d-a-platforms-peak-matrix-and-earns-star-performer-designation-in-2026-life-sciences-electroni.html",
+    "headline": "Medidata Recognized as Leader in Everest Group's 2026 Life Sciences PEAK Matrix® Assessments",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DSY"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:DSY"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d1e2cf",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633701",
+    "url_hash": "10d3abd14098573a",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/bkw-aktie-in-gruen-konzern-baut-batteriespeicher-in-polen-1036847308",
+    "headline": "BKW to Build Large-Scale Battery Storage Project in Poland",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BKW"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BKW"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-3dc95e",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633700",
+    "url_hash": "def62b82947417e4",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424307/0/en/coloplast-a-s-announcement-no-16-2026-coloplast-appoints-prosun-niyogi-as-executive-vice-president-of-wound-tissue-repair.html",
+    "headline": "Coloplast Appoints Prosun Niyogi as Executive Vice President of Wound & Tissue Repair",
+    "source": "fiscal_ai",
+    "symbols": [
+      "COLO.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:COLO.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b12f9c",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633704",
+    "url_hash": "f5a9dcbf23c0a3a1",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize.html",
+    "headline": "Carlsberg Divests Canadian Business to Tilray Brands for CAD $100 Million",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CARL.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:CARL.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-f711fd",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633703",
+    "url_hash": "cfd971098e2f42f6",
+    "url": "https://www.manilatimes.net/2026/12/19/tmt-newswire/globenewswire/first-instance-ruling-in-the-case-concerning-biomar-chile-sa/2494539",
+    "headline": "Schouw & Co. Subsidiary BioMar Chile Receives First-Instance Ruling in Competition Case",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SCHO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SCHO"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-1e572f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633702",
+    "url_hash": "5e53246c17ec2316",
+    "url": "https://insurancenewsnet.com/oarticle/am-best-affirms-credit-ratings-of-gaviota-re-s-a-2",
+    "headline": "AM Best Affirms Credit Ratings of Repsol's Captive Insurer Gaviota Re S.A.",
+    "source": "fiscal_ai",
+    "symbols": [
+      "REP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:REP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-6c1924",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633706",
+    "url_hash": "75817b584cf836c3",
+    "url": "https://www.offshore-energy.biz/2026/12/18/snam-expands-portfolio-with-stake-in-italian-lng-project",
+    "headline": "Snam to Acquire Fin Gas to Gain Indirect Stake in LNG Medgas Terminal",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SRG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:SRG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-429502",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633705",
+    "url_hash": "70aa28fe59b7f229",
+    "url": "https://www.placera.se/telegram/bravida-holding-seb-ser-fortsatt-tillvaxtpotential-i-bravida-upprepar-kop-20261218",
+    "headline": "SEB reiterates buy rating for Bravida",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BRAV"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BRAV"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ad4f02",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633709",
+    "url_hash": "495b80b7c293c61f",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-elmos-semiconductor-se-shares-in-jumakos-beteiligungsgesellschaft-transferred-to-charitable-foundation-1036847392",
+    "headline": "Elmos Semiconductor SE: Shares in Jumakos Beteiligungsgesellschaft transferred to charitable foundation",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ELG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ELG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-9526e6",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633708",
+    "url_hash": "8548969bd0e5c9be",
+    "url": "https://techmeme.com/index.html",
+    "headline": "CD Projekt Establishes Dedicated Team for Side Content in The Witcher 4",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CDR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:CDR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-eb656d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633707",
+    "url_hash": "32398ae37fce1400",
+    "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
+    "headline": "Zealand Pharma Announces Total Number of Shares and Voting Rights as of December 18, 2026",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ZEAL"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ZEAL"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-99a9fe",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633710",
+    "url_hash": "8218e34caca7ba4b",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/en/bic-share-capital-reduction-by-cancellation-of-treasury-shares.html",
+    "headline": "Société BIC Announces Share Capital Adjustment Following Share Cancellation",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "traded_within_3_days:BB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-cd9505",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633713",
+    "url_hash": "cfa5a2b138e6c051",
+    "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261218003986",
+    "headline": "CPI Europe AG: Major Holdings Notification",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CPI"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:CPI"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-839dcb",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633712",
+    "url_hash": "92bcde47a238d59d",
+    "url": "https://www.finanzen.at/nachrichten/aktien/vw-aktie-im-blick-nutzfahrzeugtochter-man-legt-nach-einigung-milliarden-programm-auf-1036847414",
+    "headline": "MAN Truck & Bus Reaches Labor Agreement and Announces €1 Billion Investment",
+    "source": "fiscal_ai",
+    "symbols": [
+      "VOW3"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:VOW3"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-0ef99f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633711",
+    "url_hash": "30c0570485855462",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/moody-s-senkt-ausblick-fuer-volkswagen-auf-negativ-ce7850d2da89f625",
+    "headline": "Moody's Revises Volkswagen AG Outlook to Negative",
+    "source": "fiscal_ai",
+    "symbols": [
+      "VOW3"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:VOW3"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-2dba20",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633717",
+    "url_hash": "089a77c35dd41aca",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-springer-nature-ag-&-co-kgaa-gvh-vermoegensverwaltungsgesellschaft-xxxiii-mbh-erwerb-von-aktien-von-franciscus-vrancken-peeters-dem-vorstandsvorsitzenden-des-emittenten-1036847808",
+    "headline": "Director's Dealings: Share Transaction by CEO and Associated Party",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SPG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:SPG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-13de1d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633716",
+    "url_hash": "f444cd0dec51a1b4",
+    "url": "https://www.moomoo.com/hans/news/post/1008049413",
+    "headline": "HSBC Upgrades Itaú Unibanco Holding to Buy",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ITUB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:ITUB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d7cf95",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633714",
+    "url_hash": "9b9a4e1586a25237",
+    "url": "https://iconnect007.com/landing/smt/news",
+    "headline": "Mycronic Receives Second Order for Prexision 8000 Evo",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MYCR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:MYCR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ad834e",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633718",
+    "url_hash": "d61d57482a1a5a28",
+    "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-belasst-fresenius-auf-overweight-ziel-60-40-euro-1036847111",
+    "headline": "JPMorgan Maintains 'Overweight' Rating on Fresenius",
+    "source": "fiscal_ai",
+    "symbols": [
+      "FRE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:FRE"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-419f27",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633719",
+    "url_hash": "2db15b141c8aa20e",
+    "url": "https://natlawreview.com/article/eu-general-court-clarifies-role-disclaimed-features-design-invalidity-proceedings",
+    "headline": "General Court Dismisses Puma SE Challenge to EU Design Validity",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PUM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:PUM"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-f3c231",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633721",
+    "url_hash": "9f574a7d959e9376",
+    "url": "https://www.einpresswire.com/article/963334737/fairmont-hanoi-earns-green-globe-certification-reaffirming-its-commitment-to-responsible-luxury",
+    "headline": "Fairmont Hanoi Receives Green Globe Certification",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:AC"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b619f2",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633720",
+    "url_hash": "c493c7f6587b7a3f",
+    "url": "https://www.einpresswire.com/article/963344292/swiss-tel-marianske-lazne-first-hotel-in-czech-republic-to-achieve-green-globe-certification",
+    "headline": "Swissôtel Marianske Lazne Achieves Green Globe Certification",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:AC"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-73ec17",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633722",
+    "url_hash": "9bfc7f279b6e015c",
+    "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm",
+    "headline": "First Berlin Equity Research Issues Buy Rating for Telefónica Deutschland Holding AG",
+    "source": "fiscal_ai",
+    "symbols": [
+      "O2D"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:O2D"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-2d5ce9",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633727",
+    "url_hash": "256683df1d351818",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-seco-mb-alza-target-price-202612181500027601",
+    "headline": "Mediobanca Research Raises Target Price for Seco",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:MB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-d8313a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633725",
+    "url_hash": "bc04827b1b24943b",
+    "url": "https://www.finanzen.at/nachrichten/aktien/rheinmetall-und-alstom-besiegeln-zukunft-des-werks-kassel-1036847743",
+    "headline": "Alstom and Rheinmetall Agree on Future of Kassel Plant",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ALO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:ALO"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-342258",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633724",
+    "url_hash": "93c2211227f77d6f",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-sesa-giudizi-confermati-dagli-analisti-dopo-i-conti-202612181132022629",
+    "headline": "Mediobanca Research Maintains Neutral Rating on Sesa",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:MB"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-a27da2",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633723",
+    "url_hash": "32b687dc78a50599",
+    "url": "https://it.marketscreener.com/notizie/tim-finanziamento-bei-da-500-mln-per-sviluppo-5g-cloud-e-data-center-ce7850d2d88af42d",
+    "headline": "TIM Secures €500 Million Financing from European Investment Bank for 5G and Cloud Expansion",
+    "source": "fiscal_ai",
+    "symbols": [
+      "TIT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:TIT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-a8b3eb",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633728",
+    "url_hash": "8391656c018ff864",
+    "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+    "headline": "SCOR Completes Reinsurance Transactions for Postal Life Insurance Policies",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SCR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SCR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e15b45",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634801",
+    "url_hash": "014d2cf6ba621af7",
+    "url": "https://www.finanzen.ch/nachrichten/konjunktur/lufthansa-aktie-stabil-pilotengewerkschaft-von-swiss-beklagt-festgefahrene-gav-verhandlungen-1036847268",
+    "headline": "SWISS Pilot Union Reports Stalled Contract Negotiations",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LHA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:LHA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-7ffd9f",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633730",
+    "url_hash": "854e232a8804a0dd",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_852cce38-60ee-41b7-8029-51dd23b72ddd",
+    "headline": "RATIONAL Aktiengesellschaft: Directors' Dealings Notification",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RAA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "etf_or_fund_excluded:RAA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-cc8816",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633729",
+    "url_hash": "dd81b6797bcb9a78",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427688-mtu-aero-interessiert-sich-fuer-britischen-luftfahrtkonzern-melrose-015.htm",
+    "headline": "MTU Aero Engines Submits Preliminary Expression of Interest for Melrose Industries",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MTX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:MTX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b491a5",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634807",
+    "url_hash": "253ae1a3aa49b1a0",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_5ff1eebb-b951-4fb1-92b7-524592b04b83",
+    "headline": "Securitas Division Head Jorge Couto Sells Shares",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SECU.B"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:SECU.B"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-001443",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634808",
+    "url_hash": "d46e78c6afd4187f",
+    "url": "https://www.euro2day.gr/news/highlights/article-news/2385505/to-renault-clio-anadeihthhke-aytokinhto-ths-hronias-2027-gia-thn-ellada.html",
+    "headline": "Renault Clio Named 'Car of the Year 2027' in Greece",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RNO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:RNO"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-e93ac0",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634809",
+    "url_hash": "7aa4af9a2898ebb2",
+    "url": "https://ch.marketscreener.com/boerse-nachrichten/man-truck-bus-plant-nach-tarifeinigung-milliarden-investition-ce7850d2d880f120",
+    "headline": "MAN Truck & Bus Announces €1 Billion Investment and Long-Term Labor Agreement",
+    "source": "fiscal_ai",
+    "symbols": [
+      "8TRA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:8TRA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-5004c0",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634810",
+    "url_hash": "e245c6b4ce621216",
+    "url": "https://www.streetinsider.com/Globe+Newswire/KBC+Group%3A+Results+of+the+capital+increase+of+KBC+Group+NV+for+the+employees+and+effects+on+the+transparency+obligations/27495115.html",
+    "headline": "KBC Group NV Announces Results of Annual Employee Capital Increase",
+    "source": "fiscal_ai",
+    "symbols": [
+      "KBC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:KBC"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-6ed932",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634812",
+    "url_hash": "e9ebbdb32b63a0a4",
+    "url": "https://www.marketscreener.com/news/alsterresearch-upgrades-brenntag-to-buy-rating-ce7850d2d88af72c",
+    "headline": "AlsterResearch Upgrades Brenntag to Buy Rating",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BNR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:BNR"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-af73bc",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634814",
+    "url_hash": "73235c30942fbe4e",
+    "url": "https://www.marketscreener.com/news/hufvudstaden-to-lease-office-space-in-sweden-under-two-new-deals-ce7850ddd08bf720",
+    "headline": "Hufvudstaden Signs Two New Office Leases in Stockholm",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HUFV.A"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HUFV.A"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-aee9a5",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634815",
+    "url_hash": "360af4aca2862a37",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/coface-sa-berenberg-research-gibt-eine-kauf-bewertung-ab-ce7850d2d88ff522",
+    "headline": "Berenberg Research Issues Buy Rating for Coface SA",
+    "source": "fiscal_ai",
+    "symbols": [
+      "COFA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:COFA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-2f4d3c",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634818",
+    "url_hash": "b49ea106be801e77",
+    "url": "https://www.cash-online.de/a/iw-so-wenige-neue-wohnungen-wie-seit-jahren-nicht-mehr-733888/",
+    "headline": "Vonovia and Free State of Bavaria Sign Housing Construction MoU",
+    "source": "fiscal_ai",
+    "symbols": [
+      "VNA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:VNA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-3f5eca",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634817",
+    "url_hash": "2f9726ffda9ed828",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-1913-group-barclays-riduce-tp-202612181740027317",
+    "headline": "Barclays Lowers Price Target for 1913 Group",
+    "source": "fiscal_ai",
+    "symbols": [
+      "1913"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:1913"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-c433f9",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634816",
+    "url_hash": "6f60c2c0e8a94708",
+    "url": "https://www.milanofinanza.it/fashion/dal-doppio-debutto-di-hermes-al-ritorno-di-atelier-versace-a-parigi-70-show-tra-uomo-e-couture-202612181308047496",
+    "headline": "1913 Group Acquires Atelier Versace",
+    "source": "fiscal_ai",
+    "symbols": [
+      "1913"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:1913"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-00476d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634819",
+    "url_hash": "17b431d64add2535",
+    "url": "https://www.marketscreener.com/news/orsted-to-sell-50-stake-in-baltica-3-wind-farm-jv-to-poland-s-pge-ce7850d2db88f524",
+    "headline": "Ørsted to Sell 50% Stake in Baltica 3 Wind Farm JV to PGE",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PGE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:PGE"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-5ec85b",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634820",
+    "url_hash": "becc0034713a33e5",
+    "url": "https://de.marketscreener.com/boerse-nachrichten/danieli-c-officine-meccaniche-s-p-a-herabstufung-von-kaufen-auf-verkaufen-durch-alphavalue-baa-ce7850d2d88cfe2d",
+    "headline": "AlphaValue/Baader Europe Downgrades Danieli & C. Officine Meccaniche S.p.A.",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DAN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:DAN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-57a63a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634822",
+    "url_hash": "a9c59555126a01f1",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-aurubis-ag-bekanntmachung-der-einberufung-zur-hauptversammlung-am-11-02-2027-in-hamburg-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036847380",
+    "headline": "Aurubis AG Announces 2027 Annual General Meeting and Dividend Proposal",
+    "source": "fiscal_ai",
+    "symbols": [
+      "NDA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:NDA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-1291d7",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634823",
+    "url_hash": "75c64e32c7170233",
+    "url": "https://www.marketscreener.com/news/rheinmetall-plans-new-us-shipbuilding-facility-for-gmf140-warships-under-mou-ce7850d2db8df727",
+    "headline": "Rheinmetall Plans New US Shipbuilding Facility in Florida",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RHM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:RHM"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-9c41ee",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147634824",
+    "url_hash": "fe370c6e5cef5629",
+    "url": "https://es.marketscreener.com/noticias/demant-a-s-alphavalue-baader-europe-da-una-recomendaci-n-de-venta-ce7850d2d88ff621",
+    "headline": "Analyst Actions Regarding Demant A/S",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DEMANT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DEMANT"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-30c2a5",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147635919",
+    "url_hash": "e7d6e1247dab6562",
+    "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_ae23926a-959f-473c-9c25-d6f42fd5b4e9",
+    "headline": "Susquehanna International Group Increases Ownership in Castellum",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CAST"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:CAST"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-c1f184",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147666609",
+    "url_hash": "3e97c093ba6d7286",
+    "url": "https://www.investegate.co.uk/announcement/rns/jupiter-fund-management--jup/director-pdmr-shareholding/9934443",
+    "headline": "Jupiter Fund Management CFO/COO Executes Options and Sells Shares",
+    "source": "fiscal_ai",
+    "symbols": [
+      "JUP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:JUP"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-fa7cf7",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147666610",
+    "url_hash": "87670e362e8629b4",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70413254-ninety-one-uk-limited-form-8-3-melrose-industries-plc-008.htm",
+    "headline": "Ninety One UK Limited Form 8.3 Disclosure Regarding Melrose Industries Plc",
+    "source": "fiscal_ai",
+    "symbols": [
+      "N91"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:N91"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4db7ec",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147666611",
+    "url_hash": "8fce6d303b98b9d4",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427209-fuller-smith-turner-plc-director-pdmr-shareholding-015.htm",
+    "headline": "Fuller, Smith & Turner P.L.C. Announces Director Share Purchase",
+    "source": "fiscal_ai",
+    "symbols": [
+      "FSTA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:FSTA"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-8f2c63",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147666613",
+    "url_hash": "c19e9499f0fe7995",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424205/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+    "headline": "Form 8.5 (EPT/RI) Disclosure for Advanced Medical Solutions Group Plc",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AMS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:AMS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-92a0dc",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147666614",
+    "url_hash": "c248aec605cd1b54",
+    "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm",
+    "headline": "Railpen Selects Galliford Try for Smithfield Office Upgrade",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GFRD"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:GFRD"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-cb31b4",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147667721",
+    "url_hash": "2966f235ea600cf1",
+    "url": "https://tickernews.co/three-percent-of-britons-plan-vegan-diet-for-january-2027/",
+    "headline": "YouGov Survey Reports on British Intentions for Veganuary 2027",
+    "source": "fiscal_ai",
+    "symbols": [
+      "YOU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:YOU"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-dde01a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147667720",
+    "url_hash": "059762ff81aea987",
+    "url": "https://tickernews.co/black-friday-2026-shopping-trends-in-the-u-s/",
+    "headline": "YouGov Releases Data on 2026 Black Friday and Cyber Monday Shopping",
+    "source": "fiscal_ai",
+    "symbols": [
+      "YOU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:YOU"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-0beb19",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147667719",
+    "url_hash": "9b34767e6550b41c",
+    "url": "https://wjno.iheart.com/content/2026-12-18-corona-named-americas-favorite-beer-in-latest-national-poll/",
+    "headline": "YouGov Publishes Third-Quarter 2026 Beer Favorability Rankings",
+    "source": "fiscal_ai",
+    "symbols": [
+      "YOU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:YOU"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-850308",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147667723",
+    "url_hash": "388e0f4028e09ae6",
+    "url": "https://www.milanofinanza.it/news/bff-alla-firma-con-cerberus-cda-in-corso-per-il-via-libera-all-aumento-di-capitale-da-400-milioni-il-202612171838308747",
+    "headline": "Pollen Street Reported as Potential Participant in BFF Bank Capital Increase",
+    "source": "fiscal_ai",
+    "symbols": [
+      "POLN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:POLN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-a1f67a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147699857",
+    "url_hash": "2794421049b4ccef",
+    "url": "https://www.einpresswire.com/article/963563648/lauritz-knudsen-deepens-ghana-investment-with-focus-on-industrial-growth-power-reliability",
+    "headline": "Lauritz Knudsen Electrical & Automation Expands Operations in Ghana",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "company_not_named_in_text:SU"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-51415b",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147699859",
+    "url_hash": "af6ddffd9bc0ba64",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70427616-rightmove-plc-director-pdmr-shareholding-008.htm",
+    "headline": "Rightmove plc Announces Directorate Change and Executive Share Awards",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RMV"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:RMV"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4675c8",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700974",
+    "url_hash": "91d9fb9f283c6b02",
+    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/notice-of-dividend-currency-exchange-rate/9934274",
+    "headline": "Hill & Smith PLC Announces Dividend Currency Exchange Rate",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HILS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HILS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b7b1bc",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700973",
+    "url_hash": "4c99aed0281b1a67",
+    "url": "https://www.investegate.co.uk/announcement/rns/hill-and-smith--hils/transaction-in-own-shares/9934286",
+    "headline": "Hill & Smith PLC Employee Benefit Trust Purchases Shares",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HILS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:HILS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-21cec1",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700975",
+    "url_hash": "880b538c18ff2ad3",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424263/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+    "headline": "Man Group PLC: Form 8.3 Disclosure regarding Gamma Communications Plc",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EMG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:EMG"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-0369dc",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700976",
+    "url_hash": "9320807cfc01ad3f",
+    "url": "https://www.mirror.co.uk/authors/bradley-jolly/?pageNumber=79&service=responsive",
+    "headline": "Marks & Spencer Reports Cyber Incident Affecting Payments and Orders",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MKS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:MKS"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4ce5a4",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700978",
+    "url_hash": "ad96eedd3ae086eb",
+    "url": "https://www.marketscreener.com/news/ubs-boosts-derwent-london-pt-keeps-sell-rating-ce7850d2d88af225",
+    "headline": "UBS Boosts Derwent London Price Target, Maintains Sell Rating",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DLN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:DLN"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-103f1d",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147703217",
+    "url_hash": "74972fbe6b99a064",
+    "url": "https://www.marketscreener.com/news/citigroup-starts-tritax-big-box-reit-coverage-at-buy-ce7850d2d88af725",
+    "headline": "Citigroup Initiates Coverage of Tritax Big Box REIT with Buy Rating",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BBOX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "not_tradable_nyse_nasdaq_amex:BBOX"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-931566",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001140361-26-048726",
+    "url_hash": "15c6e8223fbc1ec6",
+    "url": "https://www.sec.gov/Archives/edgar/data/800457/000114036126048726/0001140361-26-048726-index.htm",
+    "headline": "DONEGAL GROUP INC (DGICB) SEC Form 8-K: Item 5.02 (Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers)",
+    "source": "edgar_8k",
+    "symbols": [
+      "DGICB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:DGICB($0.1M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-4b02a0",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147545697",
+    "url_hash": "f3dfcf853fe258c5",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424325/0/en/alpha-tau-successfully-treats-first-two-patients-with-locally-recurrent-prostate-cancer-using-alpha-dart-in-its-u-s-multicenter-refocus-clinical-trial.html",
+    "headline": "Alpha Tau Medical Announces First Patient Treatments in ReFOCUS Prostate Cancer Study and $20 Million Milestone Payment",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DRTS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:DRTS($5.4M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-fc098a",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001213900-26-130746",
+    "url_hash": "d300c11f7e295248",
+    "url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
+    "headline": "SB FINANCIAL GROUP, INC. (SBFG) SEC Form 8-K: Item 8.01 (Other Events), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "SBFG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:SBFG($1.7M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-ea65d5",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "edgar:0001493152-26-057309",
+    "url_hash": "04f60d3f47c93769",
+    "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226057309/0001493152-26-057309-index.htm",
+    "headline": "Aspire-Lakewood Holdings, Inc. (ASBP) SEC Form 8-K: Item 8.01 (Other Events)",
+    "source": "edgar_8k",
+    "symbols": [
+      "ASBP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:ASBP($0.1M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-6856bf",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602896",
+    "url_hash": "04750e1c722a1653",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424358/0/en/sealsq-issues-ceo-letter-to-shareholders.html",
+    "headline": "SEALSQ Issues CEO Letter Highlighting 2026 Milestones and 2027 Strategy",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LAES"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "price_below_min:LAES($3.09<$5.00)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-98b559",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602900",
+    "url_hash": "96de5e9cf64d9117",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
+    "headline": "Nanobiotix Provides Operational Update on JNJ-1900 Clinical Development Program",
+    "source": "fiscal_ai",
+    "symbols": [
+      "NBTX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:NBTX($2.8M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-63da76",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602911",
+    "url_hash": "e8c70cd66202ca1c",
+    "url": "https://www.businesswire.com/newsroom/industry/technology/batteries",
+    "headline": "ADS-TEC Energy Reports Over 300% Growth in Battery Storage Order Intake",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ADSE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:ADSE($0.1M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-b007b2",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147602909",
+    "url_hash": "d05fc98420f5c493",
+    "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-news-ads-tec-energy-secures-building-permit-for-one-of-europes-largest-battery-storage-projects-1036847332",
+    "headline": "ADS-TEC Energy Secures Building Permit for Large-Scale Battery Storage Project",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ADSE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:ADSE($0.1M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-912b37",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147633685",
+    "url_hash": "9aeec7b883a13b84",
+    "url": "https://www.moomoo.com/hans/news/post/1007968397/ambev-sa-to-go-ex-dividend-on-december-21st-2026",
+    "headline": "Ambev S.A. Announces Upcoming Ex-Dividend Date and Payouts",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ABEV"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "price_below_min:ABEV($2.63<$5.00)"
+  },
+  {
+    "id": "SEEN-20261218T184123Z-1ca071",
+    "created_utc": "2026-12-18T18:41:23Z",
+    "news_id": "alpaca:147700977",
+    "url_hash": "57a0f7734bb4dcf2",
+    "url": "https://www.marketscreener.com/news/manchester-united-in-talks-with-football-regulator-after-fan-protest-disrupts-match-ce7850d2d88dff22",
+    "headline": "Manchester United in Talks With Football Regulator After Fan Protest Disrupts Match",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MANU"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "low_liquidity:MANU($14.5M<$20M)"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-1e3272",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147491892",
+    "url_hash": "8348d311b3d4af11",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-sherwin-williams-to-410-from-370-ce7850d2d888ff24",
+    "headline": "Citigroup Adjusts Price Target on Sherwin-Williams to $410 From $370",
+    "source": "fiscal_ai",
+    "symbols": [
+      "SHW"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-fbb811",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147491893",
+    "url_hash": "27b05b1cd9e6c4b4",
+    "url": "https://www.marketscreener.com/news/macquarie-adjusts-price-target-on-mgm-resorts-international-to-44-from-46-ce7850d2d88af126",
+    "headline": "Macquarie Adjusts Price Target on MGM Resorts International to $44 From $46",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MGM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-8c0d21",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147491894",
+    "url_hash": "f999a10dcf4e3c52",
+    "url": "https://www.marketscreener.com/news/evercore-isi-adjusts-price-target-on-gen-digital-to-39-from-38-ce7850d2d888f125",
+    "headline": "Evercore ISI Adjusts Price Target on Gen Digital to $39 From $38",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GEN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-5b3ceb",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147491895",
+    "url_hash": "63334304205527a9",
+    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-consolidated-edison-to-117-from-124-ce7850d2d881f022",
+    "headline": "Mizuho Adjusts Price Target on Consolidated Edison to $117 From $124",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ED"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-bc6bca",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147491896",
+    "url_hash": "9357705a0fd89a5e",
+    "url": "https://www.moomoo.com/hans/news/post/1008054885",
+    "headline": "BofA Securities Adjusts Brookdale Senior Living Price Target",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BKD"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-973871",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147492824",
+    "url_hash": "b858e84edd56f70e",
+    "url": "https://www.moomoo.com/ja/news/post/1008053234",
+    "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
+    "source": "fiscal_ai",
+    "symbols": [
+      "GPOR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-5fe56c",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "edgar:0001193125-26-502222",
+    "url_hash": "7ae1dfbdb1940a4c",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
+    "headline": "Victory Capital Holdings, Inc. (VCTR) SEC Form 8-K: Item 7.01 (Regulation FD Disclosure), Item 9.01 (Financial Statements and Exhibits)",
+    "source": "edgar_8k",
+    "symbols": [
+      "VCTR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-1c9cfe",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147518781",
+    "url_hash": "a99ab1cde043dd1a",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+    "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ACN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-802d16",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "edgar:0000812011-26-000190",
+    "url_hash": "d52ee51dcc4fa52d",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
+    "headline": "VAIL RESORTS INC (MTN) SEC Form 8-K: Item 5.02 (Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers), Item 5.07 (Submission of Matters to a Vote of Security Holders)",
+    "source": "edgar_8k",
+    "symbols": [
+      "MTN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-9a117a",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147547574",
+    "url_hash": "32b2eb070e6e9ecf",
+    "url": "https://www.marketscreener.com/news/hsbc-sees-f80-ramp-up-as-key-profit-driver-for-ferrari-in-fy27-ce7850d2d98ef620",
+    "headline": "HSBC Identifies F80 Ramp-up as Key Profit Driver for Ferrari in FY27",
+    "source": "fiscal_ai",
+    "symbols": [
+      "RACE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-79f5e7",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573839",
+    "url_hash": "71d24b094003eb64",
+    "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
+    "headline": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AMZN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-0eba1f",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573840",
+    "url_hash": "88a6ac84d174f2d9",
+    "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
+    "headline": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MSFT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-645854",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573841",
+    "url_hash": "4b454c8681f55de0",
+    "url": "https://www.moomoo.com/news/post/1008041604/the-software-doomsday-storm-triggered-by-claude-is-far-from",
+    "headline": "Blackstone Executive Discusses AI Integration in Software Sector",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BX"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-857b3c",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573843",
+    "url_hash": "fdb44c42265aa352",
+    "url": "https://www.varindia.com/news/vertiv-and-iit-madras-to-train-5-000-students-in-digital-manufacturing-in-kerala",
+    "headline": "Vertiv Expands Partnership with IIT Madras to Promote Digital Manufacturing in Rural India",
+    "source": "fiscal_ai",
+    "symbols": [
+      "VRT"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-e06f1c",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573844",
+    "url_hash": "4d877fe96608305f",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70425856-astellas-pharma-inc-padcev-enfortumab-vedotin-in-combination-with-merck-s-keytruda-pembrolizumab-approved-in-japan-as-the-first-and-only-periope-008.htm",
+    "headline": "Keytruda Combination Approved in Japan for Muscle-Invasive Bladder Cancer",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MRK"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:headline_missing_company:MRK"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-9ae9f2",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573845",
+    "url_hash": "8a6565daaa275e6b",
+    "url": "https://www.prnewswire.com/news-releases/hisense-makes-holiday-hosting-easier-with-two-lowes-exclusive-kitchen-upgrades-302971702.html",
+    "headline": "Hisense Announces Holiday Pricing for Appliances at Lowe's",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LOW"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-cb1ed5",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573846",
+    "url_hash": "77da8f60dcae83f3",
+    "url": "https://www.newswire.lk/2026/12/18/disrupt-asia-returns-to-colombo-in-march-2027-targets-100-investors/",
+    "headline": "Mastercard to Serve as Title Sponsor for Disrupt Asia 2027",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-26c130",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573848",
+    "url_hash": "1076dd3f417ff228",
+    "url": "https://www.rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article/",
+    "headline": "Enbridge and Other Pipeline Operators Petition FERC for Long-Term Contracting Rule Changes",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ENB"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-44535f",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573849",
+    "url_hash": "dbf253d42eaea784",
+    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-ross-stores-to-240-from-255-ce7850d2db8df320",
+    "headline": "Baird Adjusts Price Target on Ross Stores to $240 From $255",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ROST"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-c0d0fc",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573850",
+    "url_hash": "bf5e6082887f37b2",
+    "url": "https://www.moomoo.com/hans/news/post/1008046637/a-quick-look-at-today-s-ratings-for-moderna-mrnaus",
+    "headline": "Wall Street Analysts Update Ratings and Price Targets for Moderna",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MRNA"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:biotech_trial_bet"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-128a21",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573851",
+    "url_hash": "ca7f2e203a7fdbef",
+    "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-norfolk-southern-to-392-from-396-ce7850d2db8df125",
+    "headline": "Bernstein Adjusts Price Target on Norfolk Southern to $392 From $396",
+    "source": "fiscal_ai",
+    "symbols": [
+      "NSC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-0d6070",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574804",
+    "url_hash": "471fd9fbd29d41cd",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-procter-gamble-price-target-to-205-from-190-maintains-buy-rating-ce7850d2d880ff25",
+    "headline": "BofA Securities Raises Procter & Gamble Price Target to $205",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-d3005a",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574806",
+    "url_hash": "3c08a726a3af8146",
+    "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-marsh-mclennan-to-215-from-203-ce7850d2db8df325",
+    "headline": "Citigroup Adjusts Price Target on Marsh & McLennan to $215 From $203",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MRSH"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-ec3d6f",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574805",
+    "url_hash": "bb88e5385133ea51",
+    "url": "https://www.einpresswire.com/article/963545281/eight-new-cengn-living-lab-projects-announced-valued-at-4-9-million-for-canadian-startups",
+    "headline": "Nokia Participates in CENGN Living Lab Smart Building Project",
+    "source": "fiscal_ai",
+    "symbols": [
+      "NOK"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:event_type_other"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-9bf579",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574807",
+    "url_hash": "7e11281552967adf",
+    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-eog-resources-to-173-from-165-ce7850d2db8df722",
+    "headline": "Mizuho Adjusts Price Target on EOG Resources to $173 From $165",
+    "source": "fiscal_ai",
+    "symbols": [
+      "EOG"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-85ad90",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574808",
+    "url_hash": "b73a436e6fd717a4",
+    "url": "https://www.marketscreener.com/news/ubs-adjusts-amgen-price-target-to-550-from-530-maintains-buy-rating-ce7850d2db8bf122",
+    "headline": "UBS Adjusts Amgen Price Target to $550 From $530, Maintains Buy Rating",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AMGN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-aa07fa",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574809",
+    "url_hash": "464d90f71b44007d",
+    "url": "https://www.techub.news/flash/ce0f6b12-f88a-44f2-9b5c-70ea5121a97f",
+    "headline": "Robinhood Launches AI Connector Supporting Muse, ChatGPT, and Grok",
+    "source": "fiscal_ai",
+    "symbols": [
+      "HOOD"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:crypto_linked"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-7622ee",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574810",
+    "url_hash": "5a7c8218243f0cc7",
+    "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-union-pacific-to-341-from-347-ce7850d2db8df124",
+    "headline": "Bernstein Adjusts Price Target on Union Pacific to $341 From $347",
+    "source": "fiscal_ai",
+    "symbols": [
+      "UNP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-9d38e4",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574812",
+    "url_hash": "82867ebcc01ff13a",
+    "url": "https://www.marketscreener.com/news/nova-scotia-s-2027-provincial-deficit-improves-on-revenue-gains-and-lower-expenditure-forecast-scot-ce7850d2d980ff26",
+    "headline": "Scotiabank Reports Improvement in Nova Scotia's 2027 Provincial Deficit Forecast",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BNS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-0e3a4a",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574813",
+    "url_hash": "ec4107168c6640a5",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-philip-morris-international-to-218-from-211-maintains-buy-ce7850d2db89f123",
+    "headline": "BofA Securities Adjusts Price Target on Philip Morris International to $218",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-cc9a96",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574814",
+    "url_hash": "73aaa73e2ed8d6ee",
+    "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227",
+    "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CVS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-c7720a",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574815",
+    "url_hash": "b40f0aba51ccaefd",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-mondelez-international-to-75-from-73-maintains-buy-rating-ce7850d2d880f221",
+    "headline": "BofA Securities Adjusts Price Target on Mondelez International to $75 From $73",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MDLZ"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-3c07a5",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574816",
+    "url_hash": "215e6dd9b1d8d9ab",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
+    "headline": "BofA Securities Adjusts PepsiCo Price Target to $153",
+    "source": "fiscal_ai",
+    "symbols": [
+      "PEP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-08aff0",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574817",
+    "url_hash": "f25bd87dbe1732ae",
+    "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-altria-to-88-from-85-maintains-buy-rating-ce7850d2db89f327",
+    "headline": "BofA Securities Adjusts Price Target on Altria to $88 From $85",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-8c6ea6",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147574818",
+    "url_hash": "e0c323b4732e16d6",
+    "url": "https://www.marketscreener.com/news/truist-adjusts-price-target-on-nike-to-24-from-29-maintains-sell-rating-ce7850ddd08af22c",
+    "headline": "Truist Securities Adjusts Nike Price Target",
+    "source": "fiscal_ai",
+    "symbols": [
+      "TFC"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-743f94",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147575786",
+    "url_hash": "30a006b4ff0fe6d0",
+    "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-conocophillips-to-166-from-149-ce7850d2db8df524",
+    "headline": "Mizuho Adjusts Price Target on ConocoPhillips to $166",
+    "source": "fiscal_ai",
+    "symbols": [
+      "COP"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-b5ed08",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147602892",
+    "url_hash": "936342cd7a605981",
+    "url": "https://www.moomoo.com/hans/news/post/1008053257/mizuho-downgrades-totalenergies-to-neutral-from-outperform-price-target-is",
+    "headline": "Mizuho Downgrades TotalEnergies to Neutral",
+    "source": "fiscal_ai",
+    "symbols": [
+      "TTE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-1baf2d",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147602920",
+    "url_hash": "bdf1f0afe4f60f77",
+    "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-moncler-barclays-riduce-target-price-202612181228021166",
+    "headline": "Barclays Adjusts Moncler Price Target",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BCS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-2270f2",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147602919",
+    "url_hash": "3229c9d99a342cc9",
+    "url": "https://www.finanzen.ch/nachrichten/obligationen/barclays-analyse-die-top-chancen-und-die-groessten-risiken-fuer-anleihen-in-2027-1036845029",
+    "headline": "Barclays Private Bank Releases 2027 Bond Market Outlook",
+    "source": "fiscal_ai",
+    "symbols": [
+      "BCS"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-951b60",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147602924",
+    "url_hash": "cc947be48c379ac1",
+    "url": "https://www.prnewswire.com/news-releases/show-up-not-show-off-what-holiday-guests-really-want-according-to-new-research-302971805.html",
+    "headline": "Diageo Promotes 'The Cocktail Collection' with New Consumer Research",
+    "source": "fiscal_ai",
+    "symbols": [
+      "DEO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-f6c6ee",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147603948",
+    "url_hash": "0be109caed126dc5",
+    "url": "https://www.marketscreener.com/news/wedbush-downgrades-criteo-sa-to-neutral-from-outperform-adjusts-price-target-to-27-50-from-21-ce7850d2d98cf523",
+    "headline": "Wedbush Downgrades Criteo S.A. to Neutral",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CRTO"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:merger_target"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-9e262f",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147634813",
+    "url_hash": "ad7e3f34d581fe03",
+    "url": "https://www.marketscreener.com/news/latam-airlines-taps-safran-electrical-power-for-apu-generators-support-on-entire-airbus-fleet-ce7850d2d88af220",
+    "headline": "LATAM Airlines Taps Safran Electrical & Power for APU Generators Support on Entire Airbus Fleet",
+    "source": "fiscal_ai",
+    "symbols": [
+      "LTM"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-446e15",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147634821",
+    "url_hash": "ed7bbda27f4a915d",
+    "url": "https://www.marketscreener.com/news/klarna-bank-faces-expanded-regulatory-requirements-after-deposit-growth-in-sweden-ce7850d2db88f72c",
+    "headline": "Klarna Bank Faces Expanded Regulatory Requirements After Deposit Growth in Sweden",
+    "source": "fiscal_ai",
+    "symbols": [
+      "KLAR"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_negative"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-788cd1",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147666612",
+    "url_hash": "8ea3dfb91508aa67",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424512/28124/en/2026-nonmelanoma-skin-cancer-drug-pipeline-and-clinical-trials-analysis-report-key-insights-into-cemiplimab-azd6750-and-rp1.html",
+    "headline": "AstraZeneca Advances Clinical Evaluation of AZD6750",
+    "source": "fiscal_ai",
+    "symbols": [
+      "AZN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:biotech_trial_bet"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-187e92",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147666615",
+    "url_hash": "730f4d4e36f8fc24",
+    "url": "https://www.marketscreener.com/news/accenture-s-ai-cybersecurity-spending-may-crowd-out-other-services-spend-morgan-stanley-says-ce7850d2db81f724",
+    "headline": "Analysts Adjust Price Targets for Accenture Following Fiscal Q1 Results",
+    "source": "fiscal_ai",
+    "symbols": [
+      "ACN"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-af47b5",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147667722",
+    "url_hash": "50644f489722bee8",
+    "url": "https://www.marketscreener.com/news/baird-downgrades-capri-holdings-to-neutral-from-outperform-price-target-is-18-ce7850ddd08dfe26",
+    "headline": "Baird Downgrades Capri Holdings to Neutral",
+    "source": "fiscal_ai",
+    "symbols": [
+      "CPRI"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:rumor_or_opinion"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-589dd3",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147699858",
+    "url_hash": "1b1d4f5b6401e48d",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424399/0/en/wise-announces-date-for-q3-fy2027-revenue-update.html",
+    "headline": "Wise Announces Date for Q3 FY2027 Revenue Update",
+    "source": "fiscal_ai",
+    "symbols": [
+      "WSE"
+    ],
+    "signal_score": null,
+    "decision": "skipped",
+    "skip_reason": "ai_rejected:direction_neutral"
+  },
+  {
+    "id": "SEEN-20261218T184238Z-2dacde",
+    "created_utc": "2026-12-18T18:42:38Z",
+    "news_id": "alpaca:147573847",
+    "url_hash": "7a9a09e49e86cba4",
+    "url": "https://www.moomoo.com/news/post/1008059326/hoteles-estelar-and-marriott-international-announce-landmark-agreement-to-debut",
+    "headline": "Marriott International Announces Agreement to Debut Marriott Hotels in Cartagena, Colombia",
+    "source": "fiscal_ai",
+    "symbols": [
+      "MAR"
+    ],
+    "signal_score": 0.153,
+    "decision": "skipped",
+    "skip_reason": "score_below_threshold(0.153<0.297)"
   }
 ]

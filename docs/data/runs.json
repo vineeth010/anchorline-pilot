@@ -360,5 +360,29 @@
       "closest_missed": "MAR",
       "daily_report_sent": false
     }
+  },
+  {
+    "id": "RUN-20261218T184239Z-5748ee",
+    "created_utc": "2026-12-18T18:42:39Z",
+    "job": "intraday",
+    "start_utc": "2026-12-18T18:40:56Z",
+    "end_utc": "2026-12-18T18:42:39Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "fetched_news": 210,
+      "step7_survivors": 48,
+      "ai_verified": 1,
+      "trades_created": 0,
+      "closest_missed": "MAR"
+    }
   }
 ]
