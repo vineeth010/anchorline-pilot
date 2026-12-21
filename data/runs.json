@@ -479,5 +479,28 @@
       "closest_missed": "STM",
       "daily_report_sent": true
     }
+  },
+  {
+    "id": "RUN-20261221T212127Z-391172",
+    "created_utc": "2026-12-21T21:21:27Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-21T21:18:34Z",
+    "end_utc": "2026-12-21T21:21:27Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 210,
+      "step7_survivors": 76,
+      "ai_verified": 8,
+      "trades_created": 1,
+      "closest_missed": "GEV",
+      "daily_report_sent": false
+    }
   }
 ]
