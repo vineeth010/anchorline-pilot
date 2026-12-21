@@ -502,5 +502,26 @@
       "closest_missed": "GEV",
       "daily_report_sent": false
     }
+  },
+  {
+    "id": "RUN-20261221T215800Z-487a8a",
+    "created_utc": "2026-12-21T21:58:00Z",
+    "job": "intraday",
+    "start_utc": "2026-12-21T21:57:58Z",
+    "end_utc": "2026-12-21T21:58:00Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "entry_window_status": "after_entry_window_utc(21:57>19:30)",
+      "positions_exited": 0
+    }
   }
 ]
