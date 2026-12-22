@@ -557,5 +557,28 @@
       "trust_updates": 0,
       "positions_exited": 0
     }
+  },
+  {
+    "id": "RUN-20261222T103838Z-87df63",
+    "created_utc": "2026-12-22T10:38:38Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-22T10:37:59Z",
+    "end_utc": "2026-12-22T10:38:38Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 210,
+      "step7_survivors": 14,
+      "ai_verified": 1,
+      "trades_created": 1,
+      "closest_missed": null,
+      "daily_report_sent": false
+    }
   }
 ]
