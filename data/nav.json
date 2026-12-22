@@ -520,5 +520,23 @@
     "spy_close": 731.93,
     "spy_return_pct": 5.57,
     "spy_index_100": 105.57
+  },
+  {
+    "id": "NAV-20261222T184514Z-2d9363",
+    "created_utc": "2026-12-22T18:45:14Z",
+    "timestamp_utc": "2026-12-22T18:45:14Z",
+    "equity": 99999.97,
+    "last_equity": 99999.97,
+    "cash": 99999.97,
+    "cash_pct": 100.0,
+    "positions_value": 0,
+    "open_positions_count": 0,
+    "nav_per_unit": 10.0,
+    "portfolio_return_pct": -0.0,
+    "today_return_pct": 0.0,
+    "portfolio_index_100": 100.0,
+    "spy_close": 728.49,
+    "spy_return_pct": 5.074,
+    "spy_index_100": 105.074
   }
 ]
