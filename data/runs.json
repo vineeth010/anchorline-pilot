@@ -664,5 +664,22 @@
       "trust_updates": 0,
       "positions_exited": 0
     }
+  },
+  {
+    "id": "RUN-20261223T002409Z-39cee9",
+    "created_utc": "2026-12-23T00:24:09Z",
+    "job": "exit",
+    "start_utc": "2026-12-23T00:24:09Z",
+    "end_utc": "2026-12-23T00:24:09Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "positions_exited": 0
+    }
   }
 ]
