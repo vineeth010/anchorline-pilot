@@ -63,5 +63,18 @@
     "message_id": "<179796511471.2490.16065749891357100362@anchorline-pilot.local>",
     "dry_run": false,
     "is_final_wrapup": false
+  },
+  {
+    "id": "RPT-20261223T184108Z-e5e0bc",
+    "created_utc": "2026-12-23T18:41:08Z",
+    "report_key": "daily:2026-12-24",
+    "date_ist": "2026-12-24",
+    "sent_utc": "2026-12-23T18:41:08Z",
+    "to": "squad_1@pg27.mesaschool.co",
+    "subject": "Anchorline pilot — daily report — 2026-12-24 — -0.00%",
+    "body": "Portfolio: $99,999.97 (-0.00% since start) | S&P 500 (SPY) same period: +5.67%\nCash: $99,999.97 (100.0%) | Open positions: 0 | Completed trades: 0 / target 20\nRules in force: version 2 (changed 2026-12-18 by email: Pilot maximum position limit (abs_cap_pct) reduced from 10% to 5% effective Monday, December 21, 2026.)\nPilot window: 2026-12-17 to 2026-12-23\n\nBought since last report:\n- None\n\nSold since last report:\n- None\n\nStill open:\n- None\n\nNo trades today because: 0 news item(s) checked since last report, none passed every gate; closest was GEV (score 0.28 vs bar 0.30, score_below_threshold(0.283<0.297)).\n\nSource trust changes: none since last report\nRunning cost (latest day): Gemini $0.0000 (list-price equiv $0.0167) | total to date $0.0000 (list-price equiv $0.8022)\nDashboard: https://vineeth010.github.io/anchorline-pilot/\n\nPaper trading only. Learning exercise. Not investment advice.",
+    "message_id": "<179805126745.2267.4637357118379491001@anchorline-pilot.local>",
+    "dry_run": false,
+    "is_final_wrapup": false
   }
 ]
