@@ -770,5 +770,26 @@
       "closest_missed": null,
       "daily_report_sent": false
     }
+  },
+  {
+    "id": "RUN-20261223T194916Z-273bed",
+    "created_utc": "2026-12-23T19:49:16Z",
+    "job": "intraday",
+    "start_utc": "2026-12-23T19:49:12Z",
+    "end_utc": "2026-12-23T19:49:16Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "entry_window_status": "after_entry_window_utc(19:49>17:00)",
+      "positions_exited": 0
+    }
   }
 ]
