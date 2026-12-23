@@ -6,7 +6,7 @@
   "starting_spy_close": 693.31,
   "account_configured": true,
   "last_setup_utc": "2026-12-16T17:33:48Z",
-  "last_news_cursor_utc": "2026-12-23T18:02:17Z",
+  "last_news_cursor_utc": "2026-12-23T19:02:48Z",
   "last_edgar_cursor_utc": null,
   "last_quiet_reason": null,
   "account_config_snapshot": {
@@ -23,5 +23,5 @@
     "skip_reason": "score_below_threshold(0.283<0.297)"
   },
   "live_positions": [],
-  "last_nav_utc": "2026-12-23T18:41:07Z"
+  "last_nav_utc": "2026-12-23T19:30:06Z"
 }
