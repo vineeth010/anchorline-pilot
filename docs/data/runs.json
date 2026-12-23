@@ -701,5 +701,28 @@
       "cap_actions": 0,
       "entry_window_status": "before_entry_window_utc(00:39<14:45)"
     }
+  },
+  {
+    "id": "RUN-20261223T104154Z-0c1503",
+    "created_utc": "2026-12-23T10:41:54Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-23T10:39:29Z",
+    "end_utc": "2026-12-23T10:41:54Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "fetched_news": 210,
+      "step7_survivors": 15,
+      "ai_verified": 0,
+      "trades_created": 0,
+      "closest_missed": null,
+      "daily_report_sent": false
+    }
   }
 ]
