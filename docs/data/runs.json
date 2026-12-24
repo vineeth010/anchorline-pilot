@@ -808,5 +808,25 @@
       "trust_updates": 0,
       "positions_exited": 0
     }
+  },
+  {
+    "id": "RUN-20261224T000023Z-238ed7",
+    "created_utc": "2026-12-24T00:00:23Z",
+    "job": "intraday",
+    "start_utc": "2026-12-24T00:00:22Z",
+    "end_utc": "2026-12-24T00:00:23Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "entry_window_status": "before_entry_window_utc(00:00<14:45)"
+    }
   }
 ]
