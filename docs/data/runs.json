@@ -845,5 +845,23 @@
       "trust_updates": 0,
       "positions_exited": 0
     }
+  },
+  {
+    "id": "RUN-20261224T104807Z-db787d",
+    "created_utc": "2026-12-24T10:48:07Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-24T10:48:05Z",
+    "end_utc": "2026-12-24T10:48:07Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
