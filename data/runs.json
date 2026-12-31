@@ -1445,5 +1445,23 @@
       "cap_actions": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20261231T112514Z-32c2ea",
+    "created_utc": "2026-12-31T11:25:14Z",
+    "job": "pre_open",
+    "start_utc": "2026-12-31T11:25:12Z",
+    "end_utc": "2026-12-31T11:25:14Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "pre_open",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
