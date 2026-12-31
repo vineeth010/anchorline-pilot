@@ -1499,5 +1499,25 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20261231T204851Z-622759",
+    "created_utc": "2026-12-31T20:48:51Z",
+    "job": "intraday",
+    "start_utc": "2026-12-31T20:48:48Z",
+    "end_utc": "2026-12-31T20:48:51Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
