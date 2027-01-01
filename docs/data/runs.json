@@ -1607,5 +1607,25 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20270101T211142Z-f2c7f0",
+    "created_utc": "2027-01-01T21:11:42Z",
+    "job": "intraday",
+    "start_utc": "2027-01-01T21:11:41Z",
+    "end_utc": "2027-01-01T21:11:42Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "intraday",
+      "dry_run": false,
+      "emails_processed": 0,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "rule_exits": 0,
+      "cap_actions": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
