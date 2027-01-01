@@ -1536,5 +1536,22 @@
       "trust_updates": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20270101T012137Z-246f1e",
+    "created_utc": "2027-01-01T01:21:37Z",
+    "job": "exit",
+    "start_utc": "2027-01-01T01:21:37Z",
+    "end_utc": "2027-01-01T01:21:37Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
