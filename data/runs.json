@@ -1519,5 +1519,22 @@
       "cap_actions": 0,
       "skipped_outside_pilot_window": true
     }
+  },
+  {
+    "id": "RUN-20270101T005447Z-eb29f0",
+    "created_utc": "2027-01-01T00:54:47Z",
+    "job": "exit",
+    "start_utc": "2027-01-01T00:54:46Z",
+    "end_utc": "2027-01-01T00:54:47Z",
+    "status": "ok",
+    "dry_run": false,
+    "error": null,
+    "summary": {
+      "job": "exit",
+      "dry_run": false,
+      "newly_closed": 0,
+      "trust_updates": 0,
+      "skipped_outside_pilot_window": true
+    }
   }
 ]
